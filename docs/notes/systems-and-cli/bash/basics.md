@@ -18,6 +18,7 @@
 - `>&1` : Redirects in STDOUT.
 - `>&2` : Redirects in STDERR.
 - `>>[s]` : Appends STDOUT in a file.
+- `2>>[s]` : Appends STDERR in a file.
 - `&>>[s]` : Appends STDOU and STDERR in a file.
 - `<` : Stream import.
 - `<< EOL ... EOL` : Heredoc. `EOL` is an arbitrary markup symbol. `<<-` deletes tabs that could be present in the `...` section. Useful to maintain indentation without interpreting tabs.
