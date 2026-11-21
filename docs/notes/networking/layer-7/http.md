@@ -1,1 +1,1 @@
-# HTTP
+# HyperText Transfer Protocol (HTTP)
