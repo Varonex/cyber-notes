@@ -15,18 +15,18 @@
         </tr>
         <tr>
             <td>0</td>
-            <td colspan="2">Class</td>
-            <td>P/C</td>
-            <td colspan="5">Tag number</td>
+            <td colspan="2">Tag</td>
+            <td>Type</td>
+            <td colspan="5">Tag value</td>
         </tr>
         <tr>
             <td>1</td>
-            <td>OF</td>
+            <td>Overflow</td>
             <td colspan="7">Length</td>
         </tr>
         <tr>
-            <td>N</td>
-            <td colspan="8">Size bit</td>
+            <td>2<br/>to<br/>N</td>
+            <td colspan="8">Size byte(s)</td>
         </tr>
         <tr>
             <td>N+1</td>
