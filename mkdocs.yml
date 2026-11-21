@@ -128,6 +128,7 @@ nav:
     - "Cyber Notes": todo.md
 
     - Networking:
+        - "ASN.1": notes/networking/asn1.md
         - "OSI Model": notes/networking/osi-model.md
         - "Layer 2":
             - ARP: notes/networking/layer-2/arp.md

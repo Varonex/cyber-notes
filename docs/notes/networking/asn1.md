@@ -4,7 +4,7 @@
     <table class="packet-frame">
         <colgroup>
             <col style="width: 40px;"/>
-            <col span="8" style="width: 3%;"/>
+            <col span="8" style="width: 12%;"/>
         </colgroup>
         <tr>
             <td></td>
