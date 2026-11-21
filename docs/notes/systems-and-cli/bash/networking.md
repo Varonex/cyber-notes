@@ -56,16 +56,16 @@
 
 ## SSH
 
-| Command           | Description                                                                                                                                                             | Notable options |
-| ----------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------- |
-| `scp [u]`         | Protocole SCP basé sur SSH<br>pour le transfert de fichiers<br>orienté CLI (utile pour les<br>scripts).<br>SCP protocol based on SSH to quickly transfer files via CLI. |                 |
-| `sftp [u]`        | SFTP protocol that uses SSH. Based on the same idea of FTP but it is not the same underlaying protocl at all.                                                           |                 |
-| `ssh [u]`         | SSH protocol that inherits from TELNET, allowing remote shell connections.                                                                                              |                 |
-| `ssh-add`         |                                                                                                                                                                         |                 |
-| `ssh-agent`       |                                                                                                                                                                         |                 |
-| `ssh-copy-id [u]` |                                                                                                                                                                         |                 |
-| `ssh-keygen`      | Generate (pub, priv) key couple for SSH connections.                                                                                                                    |                 |
-| `ssh-keyscan [s]` |                                                                                                                                                                         |                 |
+| Command           | Description                                                                                                   | Notable options |
+| ----------------- | ------------------------------------------------------------------------------------------------------------- | --------------- |
+| `scp [u]`         | SCP protocol based on SSH to quickly transfer files via CLI.                                                  |                 |
+| `sftp [u]`        | SFTP protocol that uses SSH. Based on the same idea of FTP but it is not the same underlaying protocl at all. |                 |
+| `ssh [u]`         | SSH protocol that inherits from TELNET, allowing remote shell connections.                                    |                 |
+| `ssh-add`         |                                                                                                               |                 |
+| `ssh-agent`       |                                                                                                               |                 |
+| `ssh-copy-id [u]` | Copies the specified key to a remote server.                                                                  |                 |
+| `ssh-keygen`      | Generate (pub, priv) key couple for SSH connections.                                                          |                 |
+| `ssh-keyscan [s]` |                                                                                                               |                 |
 
 ## Firewall
 
@@ -75,5 +75,5 @@
 | `ebtables`  |             |                 |
 | `iptables`  |             |                 |
 | `ip6tables` |             |                 |
-| `nftables`  |             |                 |
+| `nft`       |             |                 |
 | `ufw`       |             |                 |

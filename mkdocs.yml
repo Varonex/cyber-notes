@@ -171,7 +171,7 @@ nav:
             - Scripting: notes/systems-and-cli/bash/scripting.md
         - Docker:
             - "Docker CLI": notes/systems-and-cli/docker/docker-cli.md
-            - "Docker Compose": notes/systems-and-cli/docker/docker-compose.md
+            - "Docker-compose": notes/systems-and-cli/docker/docker-compose.md
             - "Dockerfile": notes/systems-and-cli/docker/dockerfile.md
 
     - Tooling:
