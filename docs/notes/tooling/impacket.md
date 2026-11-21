@@ -1,1 +1,3 @@
---8<-- "components/legal-disclaimers.md:full"
+# Impacket
+
+--8<-- "components/legal-disclaimers.md:active"

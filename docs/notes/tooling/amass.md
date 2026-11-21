@@ -1,1 +1,3 @@
---8<-- "components/legal-disclaimers.md:full"
+# Amass
+
+--8<-- "components/legal-disclaimers.md:versa"

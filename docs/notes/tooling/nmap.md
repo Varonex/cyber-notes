@@ -1,6 +1,6 @@
-# Network Mapper
+# Network Mapper (nmap)
 
---8<-- "components/legal-disclaimers.md:full"
+--8<-- "components/legal-disclaimers.md:active"
 
 "Network Mapper". Outil d'énumération pour reconnaissance réseau.
 

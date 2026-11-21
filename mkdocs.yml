@@ -175,7 +175,6 @@ nav:
             - "Dockerfile": notes/systems-and-cli/docker/dockerfile.md
 
     - Tooling:
-        - "Aircrack-ng": notes/tooling/aircrack-ng.md
         - Amass: notes/tooling/amass.md
         - Burpsuite: notes/tooling/burpsuite.md
         - FFUF: notes/tooling/ffuf.md

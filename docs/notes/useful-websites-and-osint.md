@@ -1,6 +1,6 @@
 # Useful Open Source websites
 
---8<-- "components/legal-disclaimers.md:partial"
+--8<-- "components/legal-disclaimers.md:versa"
 
 !!! note "Access legend"
 	- 🟢: Free.
@@ -81,6 +81,8 @@ Technical OSINT consists in passively finding information about anything related
 ### Identity OSINT
 
 Identity OSINT is the art of crossing pieces of information together to track an organization, or a single person.
+
+--8<-- "components/legal-disclaimers.md:osint"
 
 | Website name                                 | Description                                                                       | Access | Rating |
 | -------------------------------------------- | --------------------------------------------------------------------------------- | :----: | :----: |

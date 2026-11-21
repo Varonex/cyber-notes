@@ -1,1 +1,1 @@
---8<-- "components/legal-disclaimers.md:full"
+--8<-- "components/legal-disclaimers.md:active"

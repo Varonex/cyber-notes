@@ -1,5 +1,9 @@
 # Bash networking basics
 
+--8<-- "components/legal-disclaimers.md:active"
+
+--8<-- "components/legal-disclaimers.md:sniffing"
+
 ## MAC & IP
 
 ### Commands
