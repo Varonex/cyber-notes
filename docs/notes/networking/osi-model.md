@@ -1,4 +1,4 @@
-# OSI
+# Open Systems Interconnection Model (OSI)
 
 The OSI model is a theoretical model that organizes networking in layers.
 
