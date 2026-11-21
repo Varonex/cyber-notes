@@ -125,7 +125,7 @@ extra:
 
 # Navigation aisée.
 nav:
-    - "Cyber Notes": todo.md
+    - "Cyber Notes": notes/todo.md
 
     - Networking:
         - "OSI Model": notes/networking/osi-model.md
@@ -161,8 +161,8 @@ nav:
 
     - "Systems & CLI":
         - Assembly:
-            - Basics: todo.md
-            - x86_64: todo.md
+            - Basics: notes/todo.md
+            - x86_64: notes/todo.md
         - Bash:
             - Awk: notes/systems-and-cli/bash/awk.md
             - Basics: notes/systems-and-cli/bash/basics.md
