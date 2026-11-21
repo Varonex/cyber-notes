@@ -140,6 +140,7 @@ nav:
             - TCP: notes/networking/layer-4/tcp.md
             - UDP: notes/networking/layer-4/udp.md
         - "Layer 6":
+            - "ASN.1": notes/networking/layer-6/asn1.md
             - TLS: notes/networking/layer-6/tls.md
         - "Layer 7":
             - DHCP: notes/networking/layer-7/dhcp.md
