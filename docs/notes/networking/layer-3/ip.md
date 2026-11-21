@@ -27,9 +27,6 @@ The first IP protocol that was used worldwide.
 
 ### How it works
 
-Addresses : 4 unsigned bytes. `W.X.Y.Z`.
-An address comes with a mask : `W'.X'.Y'.Z'`. The mask separates the Net ID from the Host ID.
-
 | Class | Prefix     | Net ID Range                     | Base Mask                    |
 | ----- | ---------- | -------------------------------- | ---------------------------- |
 | A     | `0xxxxxxx` | `1.0.0.0` to `126.0.0.0`         | `255.0.0.0`, noted `/8`      |
