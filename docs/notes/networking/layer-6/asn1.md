@@ -1,6 +1,6 @@
-# ASN.1
+# Abstract Syntax Notation 1 (ASN.1)
 
-ASN.1 is a format to send data on the network.
+Abstract Syntax Notation 1 (ASN.1) is a format to send data on the network.
 
 !!! note "Format"
 	ASN.1 is a common format used in some protocols.

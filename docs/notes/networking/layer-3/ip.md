@@ -1,4 +1,4 @@
-# IP
+# Internet Protocol (IP)
 
 Protocol organized in addresses to communicate between nodes of different networks.
 Two distinct IP versions exist : `IPv4` and `IPv6`.

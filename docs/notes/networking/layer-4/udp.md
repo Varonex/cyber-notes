@@ -1,4 +1,4 @@
-# UDP
+# User Datagram Protocol (UDP)
 
 <div class="packet-frame-wrapper">
     <table class="packet-frame">

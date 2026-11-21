@@ -1,6 +1,6 @@
 # Open Systems Interconnection Model (OSI)
 
-The OSI model is a theoretical model that organizes networking in layers.
+The Open Systems Interconnection (OSI) model is a theoretical model that organizes networking in layers.
 
 |  #  | Layer        | PDU                             | Description                                                                                              | Well-known protocols                                                                   |
 | :-: | ------------ | ------------------------------- | -------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------- |

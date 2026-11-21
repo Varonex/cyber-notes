@@ -1,4 +1,4 @@
-# TCP
+# Transmission Control Protocol (TCP)
 
 <div class="packet-frame-wrapper">
     <table class="packet-frame">
