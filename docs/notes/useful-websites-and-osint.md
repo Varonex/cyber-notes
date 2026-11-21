@@ -1,4 +1,4 @@
-# Useful Open Source websites
+# Useful websites
 
 --8<-- "components/legal-disclaimers.md:versa"
 
@@ -12,7 +12,7 @@
 	- ❌: Not a great experience.
 	- ➖: Mid experience. Can be a great tool in some situation.
 	- ✅: Great tool. Results tend to be accurate and exhaustive.
-	- ✨: Caught my attention. Would definitely recommend !
+	- ✨: Caught my attention. Would definitely recommend!
 	- ❔: Unknown.
 
 ## Anonymity
@@ -20,10 +20,27 @@
 | Website name                                   | Description                                                                                         | Access | Rating |
 | ---------------------------------------------- | --------------------------------------------------------------------------------------------------- | :----: | :----: |
 | [SimpleLogin](https://simplelogin.io)          | Email forwarder. Acts like a proxy email address.                                                   |   🟢   |   ✅    |
-| [GuerrillaMail](https://www.guerrillamail.com) | Temporary email address that allows to send mails.                                                  |   🟢   |   ✅    |
-| [TempMail](https://temp-mail.org/fr)           | Readonly temporary email address.                                                                   |   🟢   |   ✨    |
-| [Tor Project](https://temp-mail.org/fr)        | Web browser well known to have great anonymity, especially when it comes to accessing the dark net. |   🟢   |   ✅    |
-| [PrivacyTools](https://privacytools.io)        | Catalog of best tools to find alternatives of everyday tools to protect our own private life.       |   🟢   |   ✅    |
+| [GuerrillaMail](https://www.guerrillamail.com) | Temporary email address that allows you to send emails.                                             |   🟢   |   ✅    |
+| [TempMail](https://temp-mail.org)              | Readonly temporary email address.                                                                   |   🟢   |   ✨    |
+| [Tor Project](https://torproject.org)          | Web browser well known to have great anonymity, especially when it comes to accessing the dark net. |   🟢   |   ✅    |
+| [PrivacyTools](https://privacytools.io)        | Catalog of best tools to find alternatives to everyday tools to protect our own private life.       |   🟢   |   ✅    |
+
+## Code
+
+| Website name                                  | Description                                   | Access | Rating |
+| --------------------------------------------- | --------------------------------------------- | :----: | :----: |
+| [Decompiler](https://decompiler.com)          | Online decompiler.                            |   🟢   |   ➖    |
+| [de4js](https://thanhle.io.vn/de4js/)         | JS deobfuscator.                              |   🟢   |   ➖    |
+| [Godbolt](https://godbolt.org/)               | See compiled code and obfuscation techniques. |   🟢   |   ✨    |
+| [JS Deobfuscator](https://jsdeobfuscator.com) | JS deobfuscator.                              |   🟢   |   ✨    |
+| [Wandbox](https://wandbox.org/)               | Online programming playground.                |   🟢   |   ✨    |
+
+## Conversion
+
+| Website name                                   | Description                             | Access | Rating |
+| ---------------------------------------------- | --------------------------------------- | :----: | :----: |
+| [CyberChef](https://gchq.github.io/CyberChef/) | Easily change encoding. Can stack them. |   🟢   |   ✨    |
+| [dCode](https://dcode.fr)                      | Dcode.                                  |   🟢   |   ✅    |
 
 ## Exploits
 
@@ -36,6 +53,8 @@
 
 ### Dehashing
 
+--8<-- "components/legal-disclaimers.md:cracking"
+
 | Website name                     | Description                | Access | Rating |
 | -------------------------------- | -------------------------- | :----: | :----: |
 | [DeHashed](https://dehashed.com) | Dehashed content database. |   🟠   |   ❔    |
@@ -43,11 +62,19 @@
 
 ### Leak check
 
+--8<-- "components/legal-disclaimers.md:osint"
+
 | Website name                                 | Description                                        | Access | Rating |
 | -------------------------------------------- | -------------------------------------------------- | :----: | :----: |
 | [HaveIBeenPwned](https://haveibeenpwned.com) | Leak check by email.                               |   🟢   |   ✨    |
 | [Intelx](https://intelx.io)                  | Lists leaks.                                       |   🟠   |   ✅    |
-| [LeakCheck](https://leakcheck.io)            | Searches leaks specifically about email addresses. |   🟡   |   ✅    |
+| [LeakCheck](https://leakcheck.io)            | Searches leaks specifically about email addresses. |   🟠   |   ✅    |
+
+## LLM
+
+| Website name                                        | Description                          | Access | Rating |
+| --------------------------------------------------- | ------------------------------------ | :----: | :----: |
+| [FreeLLMPlayground](https://freellmplayground.com/) | Free LLM playground to test queries. |   🟠   |   ✅    |
 
 ## OSINT
 
@@ -56,7 +83,7 @@
 
 ### Technical OSINT
 
-Technical OSINT consists in passively finding information about anything related to the target's infrastructure, let it be webserver's version, whether or not a vulnerability was scanned, old DNS records, et cetera.
+Technical OSINT consists of passively finding information about anything related to the target's infrastructure, whether it be a webserver's version, whether or not a vulnerability was scanned, old DNS records, et cetera.
 
 | Website name                                                       | Description                                                                              | Access | Rating |
 | ------------------------------------------------------------------ | ---------------------------------------------------------------------------------------- | :----: | :----: |
@@ -70,13 +97,13 @@ Technical OSINT consists in passively finding information about anything related
 | [Google Dorks](https://www.exploit-db.com/google-hacking-database) | Lists known google dorks.                                                                |   🟢   |   ✅    |
 | [Grep](https://grep.app)                                           | Code snippets research.                                                                  |   🟢   |   ✨    |
 | [GreyNoise](https://viz.greynoise.io)                              | IP, uptime and CVE scanner.                                                              |   🟡   |   ❔    |
-| [LeakIX](https://leakix.net)                                       | Endpoint research with filters.                                                          |   ✅    |   ✨    |
+| [LeakIX](https://leakix.net)                                       | Endpoint research with filters.                                                          |   🟢   |   ✨    |
 | [Netcraft](https://sitereport.netcraft.com)                        | Deep domain name research and server information gathering.                              |   🟢   |   ✅    |
 | [Onyphe](https://search.onyphe.io)                                 | Domain name information gatherer.                                                        |   🟢   |   ✨    |
 | [PublicWWW](https://publicwww.com)                                 | Online HTML/CSS/JS code snippet research.                                                |   🟡   |   ➖    |
 | [Shodan](https://www.shodan.io)                                    | Endpoint research with filters.                                                          |   🟡   |   ✅    |
 | [WhoIs](https://who.is)                                            | Well-known global website scanner.                                                       |   🟢   |   ✨    |
-| [Wigle](https://wigle.net)                                         | WiFi reconnaissance. Be careful to not zoom out, or you will quickly run out of quota !  |   🟢   |   ➖    |
+| [Wigle](https://wigle.net)                                         | WiFi reconnaissance. Be careful not to zoom out, or you will quickly run out of quota!   |   🟢   |   ➖    |
 
 ### Identity OSINT
 
@@ -84,24 +111,23 @@ Identity OSINT is the art of crossing pieces of information together to track an
 
 --8<-- "components/legal-disclaimers.md:osint"
 
-| Website name                                 | Description                                                                       | Access | Rating |
-| -------------------------------------------- | --------------------------------------------------------------------------------- | :----: | :----: |
-| [Epios](https://epios.com)                   | Email and phone OSINT platform.                                                   |   🟢   |   ✅    |
-| [Facecheck](https://facecheck.id)            | Face recognition done on social medias.                                           |   🟢   |   ❔    |
-| [Hunter](https://hunter.io)                  | Finds email formats issued by a company.                                          |   🟠   |   ❔    |
-| [Lampyre](https://lampyre.io)                | Centralizes and links accounts together.                                          |   🔴   |   ❔    |
-| [Maltego](https://www.maltego.com)           | Centralizes and links accounts together.                                          |   🟠   |   ❔    |
-| [Namechk](https://namechk.com)               | Verifies the availability of a username on different platforms.                   |   🟢   |   ✅    |
-| [OSINT.industries](https://osint.industries) | Global identity OSINT platform.                                                   |   🔴   |   ❔    |
-| [OSINT.ly](https://osint.ly)                 | Global identity OSINT platform.                                                   |   🟠   |   ✨    |
-| [Phonebook](https://phonebook.cz)            | Despite the name, email addresses linked to a domain. Requires an intelx account. |   🟠   |   ❔    |
-| [Social Searcher](https://phonebook.cz)      | Basic page finder based on username.                                              |   🟢   |   ❌    |
-| [SpiderFoot](https://spiderfoot.tools)       | Username, email and IP address search engine.                                     |   🟢   |   ✨    |
-| [TinEye](https://tineye.com)                 | Inverse image search specialized in finding the base image of photoshopped ones.  |   🟢   |   ❔    |
-| [WhatsMyName](https://whatsmyname.app)       | Recherche par username.                                                           |   🟢   |   ➖    |
+| Website name                                       | Description                                                                       | Access | Rating |
+| -------------------------------------------------- | --------------------------------------------------------------------------------- | :----: | :----: |
+| [Epieos](https://epios.com)                        | Email and phone OSINT platform.                                                   |   🟢   |   ✅    |
+| [Facecheck](https://facecheck.id)                  | Face recognition done on social media.                                            |   🟢   |   ❔    |
+| [Hunter](https://hunter.io)                        | Finds email formats issued by a company.                                          |   🟠   |   ❔    |
+| [Lampyre](https://lampyre.io)                      | Centralizes and links accounts together.                                          |   🔴   |   ❔    |
+| [Maltego](https://www.maltego.com)                 | Centralizes and links accounts together.                                          |   🟠   |   ❔    |
+| [Namechk](https://namechk.com)                     | Verifies the availability of a username on different platforms.                   |   🟢   |   ✅    |
+| [OSINT.industries](https://osint.industries)       | Global identity OSINT platform.                                                   |   🔴   |   ❔    |
+| [OSINT.ly](https://osint.ly)                       | Global identity OSINT platform.                                                   |   🟠   |   ✨    |
+| [Phonebook](https://phonebook.cz)                  | Despite the name, email addresses linked to a domain. Requires an intelx account. |   🟠   |   ❔    |
+| [Social Searcher](https://www.social-searcher.com) | Basic page finder based on username.                                              |   🟢   |   ❌    |
+| [SpiderFoot](https://spiderfoot.tools)             | Username, email and IP address search engine.                                     |   🟢   |   ✨    |
+| [TinEye](https://tineye.com)                       | Inverse image search specialized in finding the base image of photoshopped ones.  |   🟢   |   ❔    |
+| [WhatsMyName](https://whatsmyname.app)             | Username search across platforms.                                                 |   🟢   |   ➖    |
 
 #### Zodiac signs
-
 
 Zodiac signs can be useful when doing personal OSINT as we can guess a range for birthdays.
 
@@ -120,6 +146,12 @@ Zodiac signs can be useful when doing personal OSINT as we can guess a range for
 | Scorpio     |  ♏   | 23/10-21/11 |
 | Sagittarius |  ♐   | 22/11-21/12 |
 
+## Steganography
+
+| Website name                          | Description                                                                   | Access | Rating |
+| ------------------------------------- | ----------------------------------------------------------------------------- | :----: | :----: |
+| [Aperi'Solve](https://aperisolve.fr/) | Solves steganography problems in images by iterating. Works with tiny images. |   🟢   |   ➖    |
+
 ## Vulnerabilities
 
 | Website name                                  | Description                                          | Access | Rating |
@@ -130,4 +162,4 @@ Zodiac signs can be useful when doing personal OSINT as we can guess a range for
 | [NVD](https://nvd.nist.gov/vuln)              | NIST CVE records with CVSS scoring.                  |   🟢   |   ✅    |
 | [SSL-Labs](https://www.ssllabs.com/ssltest/)  | SSL vulnerabilities belonging to a domain.           |   🟢   |   ✅    |
 | [URLScan](https://urlscan.io)                 | URL scanning to estimate a website's security level. |   🟢   |   ✅    |
-| [VirusTotal](https://urlscan.io)              | File malware scan.                                   |   🟢   |   ✨    |
+| [VirusTotal](https://virustotal.com)          | File malware scan.                                   |   🟢   |   ✨    |
