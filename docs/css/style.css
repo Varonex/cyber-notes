@@ -64,11 +64,11 @@
 /* Supprime uniquement la bordure du dessus pour les cellules qui prolongent le champ précédent */
 .packet-frame-wrapper > table td.visual-successor
 {
-    border-top: 1px dashed #30363d !important;
+    border-top-style: hidden;
 }
 
 /* Supprime uniquement la bordure du dessous pour les cellules qui prolongent le champ actuel */
 .packet-frame-wrapper > table td.visual-predecessor
 {
-    border-bottom: 1px dashed #30363d !important;
+    border-bottom-style: hidden;
 }
