@@ -18,29 +18,29 @@
             <td colspan="32">MAC Destination</td>
         </tr>
         <tr>
-            <td>1</td>
+            <td>4</td>
             <td colspan="16" class="visual-successor"></td>
             <td colspan="16" class="visual-predecessor">MAC Source</td>
         </tr>
         <tr>
-            <td>2</td>
+            <td>8</td>
             <td colspan="32"></td>
         </tr>
         <tr>
-            <td>3</td>
+            <td>12</td>
             <td colspan="32">VLAN Tag (Optional)</td>
         </tr>
         <tr>
-            <td>4</td>
+            <td>12</td>
             <td colspan="16">Ethernet Type</td>
             <td colspan="16" class="visual-predecessor">Data</td>
         </tr>
         <tr>
-            <td>5</td>
+            <td>16</td>
             <td colspan="32"></td>
         </tr>
         <tr>
-            <td>6</td>
+            <td>20</td>
             <td colspan="32">Frame Check Sequence (CRC)</td>
         </tr>
     </table>
