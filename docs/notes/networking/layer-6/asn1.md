@@ -30,11 +30,11 @@ Abstract Syntax Notation 1 (ASN.1) is a format to send data on the network.
             <td colspan="7">Length</td>
         </tr>
         <tr>
-            <td>2<br/>to<br/>N+1</td>
+            <td>2</td>
             <td colspan="8">Size byte(s)</td>
         </tr>
         <tr>
-            <td>N+2</td>
+            <td>3</td>
             <td colspan="8">Data</td>
         </tr>
     </table>

@@ -36,11 +36,11 @@
             <td colspan="16" class="visual-predecessor">Data</td>
         </tr>
         <tr>
-            <td>5<br/>to<br/>N</td>
+            <td>5</td>
             <td colspan="32"></td>
         </tr>
         <tr>
-            <td>N+1</td>
+            <td>6</td>
             <td colspan="32">Frame Check Sequence (CRC)</td>
         </tr>
     </table>

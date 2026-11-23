@@ -129,6 +129,7 @@ nav:
         - "OSI Model": notes/networking/osi-model.md
         - "Layer 2":
             - ARP: notes/networking/layer-2/arp.md
+            - Ethernet: notes/networking/layer-2/ethernet.md
         - "Layer 3":
             - ICMP: notes/networking/layer-3/icmp.md
             - IP: notes/networking/layer-3/ip.md
