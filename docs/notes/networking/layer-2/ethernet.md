@@ -46,7 +46,7 @@ Ethernet frame for cabled connections.
         <tr>
             <td>16</td>
             <td colspan="16" class="open-right"></td>
-            <td colspan="8" class="open-bottom"></td>
+            <td colspan="8" class="open-top"></td>
             <td colspan="8">Padding (64B min size)</td>
         </tr>
         <tr>
