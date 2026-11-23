@@ -27,8 +27,8 @@ Ethernet frame for cabled connections.
         </tr>
         <tr>
             <td>4</td>
-            <td colspan="16" class="visual-successor"></td>
-            <td colspan="16" class="visual-predecessor">MAC Source</td>
+            <td colspan="16" class="open-top"></td>
+            <td colspan="16" class="open-bottom">MAC Source</td>
         </tr>
         <tr>
             <td>8</td>
@@ -41,11 +41,12 @@ Ethernet frame for cabled connections.
         <tr>
             <td>12</td>
             <td colspan="16">Ethernet Type</td>
-            <td colspan="16" class="visual-predecessor">Data</td>
+            <td colspan="16">Data</td>
         </tr>
         <tr>
             <td>16</td>
-            <td colspan="24"></td>
+            <td colspan="16" class="open-right"></td>
+            <td colspan="8" class="open-bottom"></td>
             <td colspan="8">Padding (64B min size)</td>
         </tr>
         <tr>
