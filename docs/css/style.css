@@ -60,3 +60,9 @@
     writing-mode: vertical-lr;
     padding: 8px 0;
 }
+
+/* Supprime uniquement la bordure du dessus pour les cellules qui prolongent le champ précédent */
+.packet-frame-wrapper > table td.visual-successor
+{
+    border-top-style: hidden;
+}
