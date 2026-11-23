@@ -50,6 +50,9 @@ The first IP protocol that was used worldwide.
 
 ### Header
 
+!!! warning "Padding"
+	The header must be aligned on 4B. That's why depending on the IP options, an extra padding may be inserted.
+
 <div class="packet-frame-wrapper">
     <table class="packet-frame">
         <colgroup>
@@ -98,30 +101,30 @@ The first IP protocol that was used worldwide.
             <td colspan="8">Padding (4B alignment)</td>
         </tr>
         <tr>
-            <td>21</td>
+            <td>20</td>
             <td colspan="32">Data</td>
         </tr>
     </table>
 </div>
 
-| Field                        | Length    | Description                                                                                                           | Value                                                          |
-| ---------------------------- | --------- | --------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------- |
-| Version                      | 4b        | Version 4.                                                                                                            | `0100`                                                         |
-| I(nternet) H(eader) L(ength) | 4b        | Header length. The value is multiplied by 4 to align it on 4B.                                                        | `5-15 * 4 = 20-60`                                             |
-| Type of Service              | 1B        | Defines handling priority. Now divided in two distinct parts : `DSCP` (6b) and `ECN` (2b).                            | `0x00` to `0xFF`                                               |
-| Total Length                 | 2B        | Total length. Defines the maximum IP packet size of `2^16`.                                                           | `(IHL * 4) + \|Data\|`<br>in `20-65535`                        |
-| Identification               | 2B        | Unique identifier given to the initial packet. Helps the recipient in regrouping split packets back.                  | `0-65535`                                                      |
-| R(eserved)                   | 1b        | /                                                                                                                     | `0`                                                            |
-| D(on't) F(ragment)           | 1b        | If enabled, disables fragmentation.                                                                                   | `0`: Allows fragmentation.<br>`1`: Disallow fragmentation.     |
-| M(ore) F(ragments)           | 1b        | If set to 1, indicates that further fragments are incoming (to assemble them back).                                   | `0`: No remaining fragment.<br>`1`: More fragments are coming. |
-| Fragment Offset              | 13b       | Indicates the exact position in bytes relative to the original packet. Multiplied by 8 to express an amount of bytes. | `0-8191 * 8 = 0-65528`                                         |
-| T(ime) T(o) L(ive)           | 1B        | Number of hops before the packet gets discarded. Gets decreased by each network node until it reaches 0.              | `0-255`                                                        |
-| Protocol                     | 1B        | IANA ID for the protocol encapsulated by this packet.                                                                 | `0-255`<br>-`1`: ICMP<br>-`6`: TCP<br>-`17`: UDP<br>...        |
-| Checksum                     | 2B        | Checksum.                                                                                                             | Checksum                                                       |
-| Source Address               | 4B        | Source address.                                                                                                       | IP                                                             |
-| Destination Address          | 4B        | Destination address.                                                                                                  | IP                                                             |
-| Options + Padding            | 0B to 40B | Additional options. Padding is here to ensure the word is aligned on a multiple of 4B.                                | /                                                              |
-| Data                         | Varying   | The data segment of the packet.                                                                                       | /                                                              |
+| Field                        | Length  | Description                                                                                                           | Value                                                          |
+| ---------------------------- | ------- | --------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------- |
+| Version                      | 4b      | Version 4.                                                                                                            | `0100`                                                         |
+| I(nternet) H(eader) L(ength) | 4b      | Header length. The value is multiplied by 4 to align it on 4B.                                                        | `5-15 * 4 = 20-60`                                             |
+| Type of Service              | 1B      | Defines handling priority. Now divided in two distinct parts : `DSCP` (6b) and `ECN` (2b).                            | `0x00` to `0xFF`                                               |
+| Total Length                 | 2B      | Total length. Defines the maximum IP packet size of `2^16`.                                                           | `(IHL * 4) + \|Data\|`<br>in `20-65535`                        |
+| Identification               | 2B      | Unique identifier given to the initial packet. Helps the recipient in regrouping split packets back.                  | `0-65535`                                                      |
+| R(eserved)                   | 1b      | /                                                                                                                     | `0`                                                            |
+| D(on't) F(ragment)           | 1b      | If enabled, disables fragmentation.                                                                                   | `0`: Allows fragmentation.<br>`1`: Disallow fragmentation.     |
+| M(ore) F(ragments)           | 1b      | If set to 1, indicates that further fragments are incoming (to assemble them back).                                   | `0`: No remaining fragment.<br>`1`: More fragments are coming. |
+| Fragment Offset              | 13b     | Indicates the exact position in bytes relative to the original packet. Multiplied by 8 to express an amount of bytes. | `0-8191 * 8 = 0-65528`                                         |
+| T(ime) T(o) L(ive)           | 1B      | Number of hops before the packet gets discarded. Gets decreased by each network node until it reaches 0.              | `0-255`                                                        |
+| Protocol                     | 1B      | IANA ID for the protocol encapsulated by this packet.                                                                 | `0-255`<br>-`1`: ICMP<br>-`6`: TCP<br>-`17`: UDP<br>...        |
+| Checksum                     | 2B      | Checksum.                                                                                                             | Checksum                                                       |
+| Source Address               | 4B      | Source address.                                                                                                       | IP                                                             |
+| Destination Address          | 4B      | Destination address.                                                                                                  | IP                                                             |
+| Options + Padding            | 0-40B   | Additional options. Padding is here to ensure the word is aligned on a multiple of 4B.                                | /                                                              |
+| Data                         | Varying | The data segment of the packet.                                                                                       | /                                                              |
 
 ### Attack types
 

@@ -1,5 +1,13 @@
 # Ethernet (802.3)
 
+Ethernet frame for cabled connections.
+
+!!! note "VLAN Tag"
+    The VLAN Tag is part of the 802.1Q norm about the VLAN specification. It may not be present if the computer is not linked to a VLAN, or if the frame did not get tagged as it did not need to go through any switch. See the VLAN specification.
+
+!!! warning "Minimum size"
+	An ethernet frame must be at least 64B long. That means it may use extra padding after the data segment to reach that minimum size.
+
 <div class="packet-frame-wrapper">
     <table class="packet-frame">
         <colgroup>
@@ -37,14 +45,21 @@
         </tr>
         <tr>
             <td>16</td>
-            <td colspan="32"></td>
+            <td colspan="24"></td>
+            <td colspan="8">Padding (64B min size)</td>
         </tr>
         <tr>
             <td>20</td>
-            <td colspan="32">Frame Check Sequence (CRC)</td>
+            <td colspan="32">FCS</td>
         </tr>
     </table>
 </div>
 
-!!! note "VLAN Tag"
-    The VLAN Tag is part of the 802.1Q norm about the VLAN specification. It may not be present if the computer is not linked to a VLAN, or if the frame did not get tagged as it did not need to go through any switch.
+| Field                      | Length   | Description                                                                                     | Value                                                                                                                                                                                                                                                                            |
+| -------------------------- | -------- | ----------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| MAC Destination            | 6B       | MAC Destination address.                                                                        | MAC                                                                                                                                                                                                                                                                              |
+| MAC Source                 | 6B       | MAC Source address.                                                                             | MAC                                                                                                                                                                                                                                                                              |
+| VLAN Tag                   | 0/4B     | Optional VLAN tag when the frame traverses a tagged **Trunk** link. See the VLAN specification. | /                                                                                                                                                                                                                                                                                |
+| Ethernet Type              | 2B       | Type of ethernet packet.                                                                        | `<= 0x05DC`: IEEE 802.3 frame. Contains the size of the data segment<br><br>`>= 0x0600`: Ethernet II frame. Contains the encapsulated type of the frame<br><br>`0x0800`: IPv4<br>`0x0806`: ARP<br>`0x86DD`: IPv6<br>`0x888E`: NAC<br>`0x8100`: VLAN tag<br>`0x0842`: Wake-on-LAN |
+| Data                       | 46-1500B | The data segment of the frame. Padding can be added if necessary.                               | /                                                                                                                                                                                                                                                                                |
+| F(rame) C(heck) S(equence) | 4B       | CRC algorithm to check error transmissions.                                                     | CRC-32                                                                                                                                                                                                                                                                           |
