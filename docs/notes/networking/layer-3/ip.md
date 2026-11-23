@@ -98,7 +98,7 @@ The first IP protocol that was used worldwide.
             <td colspan="8">Padding (4B alignment)</td>
         </tr>
         <tr>
-            <td>21...</td>
+            <td>21</td>
             <td colspan="32">Data</td>
         </tr>
     </table>
