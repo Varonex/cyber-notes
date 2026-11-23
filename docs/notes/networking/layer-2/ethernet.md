@@ -33,11 +33,11 @@
         <tr>
             <td>4</td>
             <td colspan="16">Ethernet Type</td>
-            <td colspan="16">Data</td>
+            <td colspan="16" class="visual-predecessor">Data</td>
         </tr>
         <tr>
             <td>5<br/>to<br/>N</td>
-            <td colspan="32">(Data)</td>
+            <td colspan="32"></td>
         </tr>
         <tr>
             <td>N+1</td>
