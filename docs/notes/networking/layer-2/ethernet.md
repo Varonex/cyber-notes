@@ -20,11 +20,11 @@
         <tr>
             <td>1</td>
             <td colspan="16" class="visual-successor">(MAC Destination)</td>
-            <td colspan="16">MAC Source</td>
+            <td colspan="16" class="visual-predecessor">MAC Source</td>
         </tr>
         <tr>
             <td>2</td>
-            <td colspan="32" class="visual-successor">(MAC Source)</td>
+            <td colspan="32">(MAC Source)</td>
         </tr>
         <tr>
             <td>3</td>

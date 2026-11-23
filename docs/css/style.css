@@ -66,3 +66,9 @@
 {
     border-top-style: hidden;
 }
+
+/* Supprime uniquement la bordure du dessous pour les cellules qui prolongent le champ actuel */
+.packet-frame-wrapper > table td.visual-predecessor
+{
+    border-bottom-style: hidden;
+}
