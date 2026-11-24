@@ -42,14 +42,6 @@
 | [CyberChef](https://gchq.github.io/CyberChef/) | Easily change encoding. Can stack them. |   🟢   |   ✨    |
 | [dCode](https://dcode.fr)                      | Dcode.                                  |   🟢   |   ✅    |
 
-## Documents
-
-| Website name                                                         | Description                                                                              | Access | Rating |
-| -------------------------------------------------------------------- | ---------------------------------------------------------------------------------------- | :----: | :----: |
-| [Dotspotter](https://www.forensicdots.de/)                           | Automatically tries to decode yellow dots on printed documents.                          |   🟢   |   ➖    |
-| [MDF](https://www.marindelafuente.com.ar/mdf-tools/yellow-dots/)     | Yellow light decoder matrix. Does have parity check.                                     |   🟢   |   ✅    |
-| [Yellow Dots Decoder](https://yellow-dots-decoder.mathieurenaud.fr/) | Helps you manually decodes yellow dots on printed documents. Does not do a parity check. |   🟢   |   ✅    |
-
 ## Exploits
 
 | Website name                                    | Description                                        | Access | Rating |
@@ -156,9 +148,13 @@ Zodiac signs can be useful when doing personal OSINT as we can guess a range for
 
 ## Steganography
 
-| Website name                          | Description                                                                   | Access | Rating |
-| ------------------------------------- | ----------------------------------------------------------------------------- | :----: | :----: |
-| [Aperi'Solve](https://aperisolve.fr/) | Solves steganography problems in images by iterating. Works with tiny images. |   🟢   |   ➖    |
+| Website name                                                         | Description                                                                              | Access | Rating |
+| -------------------------------------------------------------------- | ---------------------------------------------------------------------------------------- | :----: | :----: |
+| [Aperi'Solve](https://aperisolve.fr/)                                | Solves steganography problems in images by iterating. Works with tiny images.            |   🟢   |   ➖    |
+| [Dotspotter](https://www.forensicdots.de/)                           | Automatically tries to decode yellow dots on printed documents.                          |   🟢   |   ➖    |
+| [MDF](https://www.marindelafuente.com.ar/mdf-tools/yellow-dots/)     | Yellow light decoder matrix. Does have parity check.                                     |   🟢   |   ✅    |
+| [Spectrum Analyzer](https://academo.org/demos/spectrum-analyzer/)    | Sound spectrum analyzer.                                                                 |   🟢   |   ✨    |
+| [Yellow Dots Decoder](https://yellow-dots-decoder.mathieurenaud.fr/) | Helps you manually decodes yellow dots on printed documents. Does not do a parity check. |   🟢   |   ✅    |
 
 ## Vulnerabilities
 
