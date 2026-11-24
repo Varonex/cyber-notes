@@ -42,6 +42,13 @@
 | [CyberChef](https://gchq.github.io/CyberChef/) | Easily change encoding. Can stack them. |   🟢   |   ✨    |
 | [dCode](https://dcode.fr)                      | Dcode.                                  |   🟢   |   ✅    |
 
+## Documents
+
+| Website name                                                         | Description                                                     | Access | Rating |
+| -------------------------------------------------------------------- | --------------------------------------------------------------- | :----: | :----: |
+| [Dotspotter](https://www.forensicdots.de/)                           | Automatically tries to decode yellow dots on printed documents. |   🟢   |   ➖    |
+| [Yellow Dots Decoder](https://yellow-dots-decoder.mathieurenaud.fr/) | Helps you manually decodes yellow dots on printed documents.    |   🟢   |   ✨    |
+
 ## Exploits
 
 | Website name                                    | Description                                        | Access | Rating |
