@@ -168,6 +168,7 @@ nav:
             - Networking: notes/systems-and-cli/bash/networking.md
             - Process: notes/systems-and-cli/bash/process.md
             - Scripting: notes/systems-and-cli/bash/scripting.md
+            - "Users & Permissions": notes/systems-and-cli/bash/users-and-permissions.md
         - Docker:
             - "Docker CLI": notes/systems-and-cli/docker/docker-cli.md
             - "Docker-compose": notes/systems-and-cli/docker/docker-compose.md
