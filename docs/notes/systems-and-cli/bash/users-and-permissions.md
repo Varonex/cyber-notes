@@ -20,7 +20,7 @@
 	- `/etc/groups` : Stores all groups.
 	- `/etc/passwd` : Stores all users.
 	- `/etc/shadow` : Stores all user-related sensitive information (password hashes, ...).
-	- `/etc/shells`: Stores all the assignable shells.
+	- `/etc/shells` : Stores all the assignable shells.
 	- `/etc/sudoers` : Stores sudoers.
 
 ## Users
