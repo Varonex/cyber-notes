@@ -92,6 +92,7 @@ You can also use `--pot=/dev/null` to redirect the pot to nowhere.
 ## Extractors
 
 Extractors exist to produce exploitable hashes from different contexts. The most common ones are:
+
 - `keepass2john` : Master password hash from a KeyPass db.
 - `office2john` : Gets office formats password hash (word, ...).
 - `pdf2john` : Gets PDF password hash.
