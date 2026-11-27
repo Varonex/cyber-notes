@@ -91,14 +91,17 @@ rm ~/.john/john.pot
 You can also use `--pot=/dev/null` to redirect the pot to nowhere.
 ## Extractors
 
-Extractors exist to produce exploitable hashes from different contexts:
+Extractors exist to produce exploitable hashes from different contexts. The most common ones are:
 - `keepass2john` : Master password hash from a KeyPass db.
-- `ssh2john` : Gets a hash from a key.
+- `office2john` : Gets office formats password hash (word, ...).
+- `pdf2john` : Gets PDF password hash.
+- `ssh2john` : Gets ssh keys password hash.
 - `unshadow` : Unshadows `/etc/shadow` (combined with `/etc/passwd`).
 - `zip2john` : Gets zip password hash.
 
 To find all of them:
 ```bash
-compgen -c | sort -u | grep -E "2john$"
-whence -pm "*2john" # Works on kali, with zsh
+compgen -c | sort -u | grep -E "2john"
+whence -pm "*2john*" # Works on kali, with zsh
+ls /usr/share/john/*2john* # All scripts that are not symlinked in PATH
 ```
