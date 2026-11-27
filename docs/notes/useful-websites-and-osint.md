@@ -19,11 +19,12 @@
 
 | Website name                                   | Description                                                                                         | Access | Rating |
 | ---------------------------------------------- | --------------------------------------------------------------------------------------------------- | :----: | :----: |
-| [SimpleLogin](https://simplelogin.io)          | Email forwarder. Acts like a proxy email address.                                                   |   🟢   |   ✅    |
 | [GuerrillaMail](https://www.guerrillamail.com) | Temporary email address that allows you to send emails.                                             |   🟢   |   ✅    |
+| [PrivacyTools](https://privacytools.io)        | Catalog of best tools to find alternatives to everyday tools to protect our own private life.       |   🟢   |   ✅    |
+| [SimpleLogin](https://simplelogin.io)          | Email forwarder. Acts like a proxy email address.                                                   |   🟢   |   ✅    |
 | [TempMail](https://temp-mail.org)              | Readonly temporary email address.                                                                   |   🟢   |   ✨    |
 | [Tor Project](https://torproject.org)          | Web browser well known to have great anonymity, especially when it comes to accessing the dark net. |   🟢   |   ✅    |
-| [PrivacyTools](https://privacytools.io)        | Catalog of best tools to find alternatives to everyday tools to protect our own private life.       |   🟢   |   ✅    |
+| [YopMail](https://yopmail.com)                 | Customizable temporary email address.                                                               |   🟢   |   ✨    |
 
 ## Code
 
