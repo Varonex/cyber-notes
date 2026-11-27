@@ -176,21 +176,28 @@ nav:
 
     - Tooling:
         - Amass: notes/tooling/amass.md
-        - Burpsuite: notes/tooling/burpsuite.md
-        - FFUF: notes/tooling/ffuf.md
+        - Bloodhound: notes/tooling/bloodhound.md
+        - Certipy: notes/tooling/certipy.md
+        - Coercer: notes/tooling/coercer.md
+        - Curl: notes/tooling/curl.md
+        - DirBuster: notes/tooling/dirbuster.md
+        - DonPapi: notes/tooling/donpapi.md
+        - Enum4Linux: notes/tooling/enum4linux.md
+        - Ffuf: notes/tooling/ffuf.md
         - GoBuster: notes/tooling/gobuster.md
         - Hashcat: notes/tooling/hashcat.md
+        - Hydra: notes/tooling/hydra.md
         - Impacket: notes/tooling/impacket.md
         - John: notes/tooling/john.md
         - Masscan: notes/tooling/masscan.md
         - Metasploit: notes/tooling/metasploit.md
         - NetExec: notes/tooling/netexec.md
+        - Nikto: notes/tooling/nikto.md
         - Nmap: notes/tooling/nmap.md
         - Responder: notes/tooling/responder.md
         - SpiderFoot: notes/tooling/spider-foot.md
         - SQLMap: notes/tooling/sqlmap.md
         - Subfinder: notes/tooling/subfinder.md
         - TheHarverster: notes/tooling/the-harvester.md
-        - Wireshark: notes/tooling/wireshark.md
 
     - "Useful websites & OSINT": notes/useful-websites-and-osint.md
