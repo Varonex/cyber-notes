@@ -6,8 +6,6 @@
 
 ## MAC & IP
 
-### Commands
-
 | Command          | Description                                                                                                           | Notable options                                                                                                                                                                                                                                                                                  |
 | ---------------- | --------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
 | `arp`            | Displays the ARP table. Legacy command.                                                                               | `-a`: BSD format.<br>`-d [e]` : Add an entry.<br>`-D [a]` : Uses the specified hardware.<br>`-e` : Linux format.<br>`-f [f]` : Reads from a file, or from `/etc/ethers`.<br>`-i [i]` : Uses the specified interface.<br>`-p` : Protocol.<br>`-s [e]` : Deletes an entry.<br>`-v` : Verbose mode. |
@@ -17,7 +15,7 @@
 | `route`          | Configuration tool to handle the routing table.                                                                       | TODO                                                                                                                                                                                                                                                                                             |
 | `traceroute [i]` | Progressively sends ICMP packets to a specific destination. Progressively increaes TTL to identify all the middlemen. | TODO                                                                                                                                                                                                                                                                                             |
 
-### Objects of IP
+### `ip [o]`
 
 | Object       | Description                             | Subobject                                                                                                                                                                                |
 | ------------ | --------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
