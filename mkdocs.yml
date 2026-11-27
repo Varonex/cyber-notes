@@ -194,6 +194,7 @@ nav:
         - NetExec: notes/tooling/netexec.md
         - Nikto: notes/tooling/nikto.md
         - Nmap: notes/tooling/nmap.md
+        - Proxychains: notes/tooling/proxychains.md
         - Responder: notes/tooling/responder.md
         - SpiderFoot: notes/tooling/spider-foot.md
         - SQLMap: notes/tooling/sqlmap.md
