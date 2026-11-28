@@ -36,18 +36,21 @@
 | [JS Deobfuscator](https://jsdeobfuscator.com) | JS deobfuscator.                              |   🟢   |   ✨    |
 | [Wandbox](https://wandbox.org/)               | Online programming playground.                |   🟢   |   ✨    |
 
-## Conversion
+## Encoding & Decoding
 
-| Website name                                   | Description                             | Access | Rating |
-| ---------------------------------------------- | --------------------------------------- | :----: | :----: |
-| [CyberChef](https://gchq.github.io/CyberChef/) | Easily change encoding. Can stack them. |   🟢   |   ✨    |
-| [dCode](https://dcode.fr)                      | Dcode.                                  |   🟢   |   ✅    |
+| Website name                                            | Description                                   | Access | Rating |
+| ------------------------------------------------------- | --------------------------------------------- | :----: | :----: |
+| [CyberChef](https://gchq.github.io/CyberChef/)          | Easily change encoding. Can stack them.       |   🟢   |   ✨    |
+| [dCode](https://dcode.fr)                               | Multipurpose cipher, encoding and CTF solver. |   🟢   |   ✨    |
+| [Punch80](https://punch80.pocket-comet.workers.dev/en/) | IBM 80 punch card decoder.                    |   🟢   |   ✨    |
 
-## Exploits
+## Exploits & CVEs
 
 | Website name                                    | Description                                        | Access | Rating |
 | ----------------------------------------------- | -------------------------------------------------- | :----: | :----: |
+| [CVE](https://www.cve.org)                      | Official CVE records.                              |   🟢   |   ✅    |
 | [Exploit DB](https://www.exploit-db.com)        | Well-known exploits list.                          |   🟢   |   ✅    |
+| [NVD](https://nvd.nist.gov/vuln)                | NIST CVE records with CVSS scoring.                |   🟢   |   ✅    |
 | [Trickest/CVE](https://github.com/trickest/cve) | Github repository listing PoC for well-known CVEs. |   🟢   |   ✅    |
 
 ## Leaks
@@ -71,11 +74,14 @@
 | [Intelx](https://intelx.io)                  | Lists leaks.                                       |   🟠   |   ✅    |
 | [LeakCheck](https://leakcheck.io)            | Searches leaks specifically about email addresses. |   🟠   |   ✅    |
 
-## LLM
+## Malware analysis & CTI
 
-| Website name                                        | Description                          | Access | Rating |
-| --------------------------------------------------- | ------------------------------------ | :----: | :----: |
-| [FreeLLMPlayground](https://freellmplayground.com/) | Free LLM playground to test queries. |   🟠   |   ✅    |
+| Website name                                  | Description                                          | Access | Rating |
+| --------------------------------------------- | ---------------------------------------------------- | :----: | :----: |
+| [AlienVault](https://otx.alienvault.com)      | CTI platform.                                        |   🟡   |   ❔    |
+| [HybridAnalysis](https://hybrid-analysis.com) | File and URL malware scans.                          |   🟢   |   ✅    |
+| [URLScan](https://urlscan.io)                 | URL scanning to estimate a website's security level. |   🟢   |   ✅    |
+| [VirusTotal](https://virustotal.com)          | File malware scan.                                   |   🟢   |   ✨    |
 
 ## OSINT
 
@@ -103,6 +109,7 @@ Technical OSINT consists of passively finding information about anything related
 | [Onyphe](https://search.onyphe.io)                                 | Domain name information gatherer.                                                        |   🟢   |   ✨    |
 | [PublicWWW](https://publicwww.com)                                 | Online HTML/CSS/JS code snippet research.                                                |   🟡   |   ➖    |
 | [Shodan](https://www.shodan.io)                                    | Endpoint research with filters.                                                          |   🟡   |   ✅    |
+| [SSL-Labs](https://www.ssllabs.com/ssltest/)                       | SSL vulnerabilities belonging to a domain.                                               |   🟢   |   ✅    |
 | [WhoIs](https://who.is)                                            | Well-known global website scanner.                                                       |   🟢   |   ✨    |
 | [Wigle](https://wigle.net)                                         | WiFi reconnaissance. Be careful not to zoom out, or you will quickly run out of quota!   |   🟢   |   ➖    |
 
@@ -114,7 +121,7 @@ Identity OSINT is the art of crossing pieces of information together to track an
 
 | Website name                                       | Description                                                                       | Access | Rating |
 | -------------------------------------------------- | --------------------------------------------------------------------------------- | :----: | :----: |
-| [Epieos](https://epios.com)                        | Email and phone OSINT platform.                                                   |   🟢   |   ✅    |
+| [Epieos](https://epieos.com)                       | Email and phone OSINT platform.                                                   |   🟢   |   ✅    |
 | [Facecheck](https://facecheck.id)                  | Face recognition done on social media.                                            |   🟢   |   ❔    |
 | [Hunter](https://hunter.io)                        | Finds email formats issued by a company.                                          |   🟠   |   ❔    |
 | [Lampyre](https://lampyre.io)                      | Centralizes and links accounts together.                                          |   🔴   |   ❔    |
@@ -147,24 +154,12 @@ Zodiac signs can be useful when doing personal OSINT as we can guess a range for
 | Scorpio     |  ♏   | 23/10-21/11 |
 | Sagittarius |  ♐   | 22/11-21/12 |
 
-## Steganography
+## Steganography & Forensics
 
-| Website name                                                         | Description                                                                              | Access | Rating |
-| -------------------------------------------------------------------- | ---------------------------------------------------------------------------------------- | :----: | :----: |
-| [Aperi'Solve](https://aperisolve.fr/)                                | Solves steganography problems in images by iterating. Works with tiny images.            |   🟢   |   ➖    |
-| [Dotspotter](https://www.forensicdots.de/)                           | Automatically tries to decode yellow dots on printed documents.                          |   🟢   |   ➖    |
-| [MDF](https://www.marindelafuente.com.ar/mdf-tools/yellow-dots/)     | Yellow light decoder matrix. Does have parity check.                                     |   🟢   |   ✅    |
-| [Spectrum Analyzer](https://academo.org/demos/spectrum-analyzer/)    | Sound spectrum analyzer.                                                                 |   🟢   |   ✨    |
-| [Yellow Dots Decoder](https://yellow-dots-decoder.mathieurenaud.fr/) | Helps you manually decodes yellow dots on printed documents. Does not do a parity check. |   🟢   |   ✅    |
-
-## Vulnerabilities
-
-| Website name                                  | Description                                          | Access | Rating |
-| --------------------------------------------- | ---------------------------------------------------- | :----: | :----: |
-| [AlientVault](https://otx.alienvault.com)     | CTI platform.                                        |   🟡   |   ❔    |
-| [CVE](https://www.cve.org)                    | Official CVE records.                                |   🟢   |   ✅    |
-| [HybridAnalysis](https://hybrid-analysis.com) | File and URL malware scans.                          |   🟢   |   ✅    |
-| [NVD](https://nvd.nist.gov/vuln)              | NIST CVE records with CVSS scoring.                  |   🟢   |   ✅    |
-| [SSL-Labs](https://www.ssllabs.com/ssltest/)  | SSL vulnerabilities belonging to a domain.           |   🟢   |   ✅    |
-| [URLScan](https://urlscan.io)                 | URL scanning to estimate a website's security level. |   🟢   |   ✅    |
-| [VirusTotal](https://virustotal.com)          | File malware scan.                                   |   🟢   |   ✨    |
+| Website name                                                         | Description                                                                             | Access | Rating |
+| -------------------------------------------------------------------- | --------------------------------------------------------------------------------------- | :----: | :----: |
+| [Aperi'Solve](https://aperisolve.fr/)                                | Solves steganography problems in images by iterating. Works with tiny images.           |   🟢   |   ➖    |
+| [Dotspotter](https://www.forensicdots.de/)                           | Automatically tries to decode yellow dots on printed documents.                         |   🟢   |   ➖    |
+| [MDF](https://www.marindelafuente.com.ar/mdf-tools/yellow-dots/)     | Yellow light decoder matrix. Does have parity check.                                    |   🟢   |   ✅    |
+| [Spectrum Analyzer](https://academo.org/demos/spectrum-analyzer/)    | Sound spectrum analyzer.                                                                |   🟢   |   ✨    |
+| [Yellow Dots Decoder](https://yellow-dots-decoder.mathieurenaud.fr/) | Helps you manually decode yellow dots on printed documents. Does not do a parity check. |   🟢   |   ✅    |
