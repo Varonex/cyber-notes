@@ -1,0 +1,12 @@
+name: zensical-offline-compiler
+
+services:
+    zensical:
+        image: zensical/zensical
+        container_name: cybernotes-zensical
+        ports:
+            - "127.0.0.1:8000:8000"
+        volumes:
+            - .:/docs
+        command: serve --dev-addr 0.0.0.0:8000
+        restart: unless-stopped
