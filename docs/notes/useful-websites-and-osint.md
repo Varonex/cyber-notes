@@ -35,6 +35,7 @@
 | [Godbolt](https://godbolt.org/)               | See compiled code and obfuscation techniques. |   🟢   |   ✨    |
 | [JS Deobfuscator](https://jsdeobfuscator.com) | JS deobfuscator.                              |   🟢   |   ✨    |
 | [Wandbox](https://wandbox.org/)               | Online programming playground.                |   🟢   |   ✨    |
+| [Webhook](https://webhook.site)               | Free online webhook creator.                  |   🟢   |   ✅    |
 
 ## Encoding & Decoding
 
@@ -42,6 +43,7 @@
 | ------------------------------------------------------- | --------------------------------------------- | :----: | :----: |
 | [CyberChef](https://gchq.github.io/CyberChef/)          | Easily change encoding. Can stack them.       |   🟢   |   ✨    |
 | [dCode](https://dcode.fr)                               | Multipurpose cipher, encoding and CTF solver. |   🟢   |   ✨    |
+| [JWTio](https://www.jwt.io/)                            | JWT-related encoder & decoder.                |   🟢   |   ➖    |
 | [Punch80](https://punch80.pocket-comet.workers.dev/en/) | IBM 80 punch card decoder.                    |   🟢   |   ✨    |
 
 ## Exploits & CVEs
@@ -53,26 +55,19 @@
 | [NVD](https://nvd.nist.gov/vuln)                | NIST CVE records with CVSS scoring.                |   🟢   |   ✅    |
 | [Trickest/CVE](https://github.com/trickest/cve) | Github repository listing PoC for well-known CVEs. |   🟢   |   ✅    |
 
-## Leaks
-
-### Dehashing
-
---8<-- "components/legal-disclaimers.md:cracking"
-
-| Website name                     | Description                | Access | Rating |
-| -------------------------------- | -------------------------- | :----: | :----: |
-| [DeHashed](https://dehashed.com) | Dehashed content database. |   🟠   |   ❔    |
-| [Snusbase](https://snusbase.com) | Dehashed content database. |   🔴   |   ❔    |
-
-### Leak check
+## Leak & Breaches
 
 --8<-- "components/legal-disclaimers.md:osint"
 
+--8<-- "components/legal-disclaimers.md:cracking"
+
 | Website name                                 | Description                                        | Access | Rating |
 | -------------------------------------------- | -------------------------------------------------- | :----: | :----: |
+| [DeHashed](https://dehashed.com)             | Dehashed content database.                         |   🟠   |   ❔    |
 | [HaveIBeenPwned](https://haveibeenpwned.com) | Leak check by email.                               |   🟢   |   ✨    |
 | [Intelx](https://intelx.io)                  | Lists leaks.                                       |   🟠   |   ✅    |
 | [LeakCheck](https://leakcheck.io)            | Searches leaks specifically about email addresses. |   🟠   |   ✅    |
+| [Snusbase](https://snusbase.com)             | Dehashed content database.                         |   🔴   |   ❔    |
 
 ## Malware analysis & CTI
 
@@ -110,6 +105,7 @@ Technical OSINT consists of passively finding information about anything related
 | [PublicWWW](https://publicwww.com)                                 | Online HTML/CSS/JS code snippet research.                                                |   🟡   |   ➖    |
 | [Shodan](https://www.shodan.io)                                    | Endpoint research with filters.                                                          |   🟡   |   ✅    |
 | [SSL-Labs](https://www.ssllabs.com/ssltest/)                       | SSL vulnerabilities belonging to a domain.                                               |   🟢   |   ✅    |
+| [ViewDNS](https://viewdns.info/)                                   | Multipurpose DNS/IP and other useful tools website.                                      |   🟢   |   ➖    |
 | [WhoIs](https://who.is)                                            | Well-known global website scanner.                                                       |   🟢   |   ✨    |
 | [Wigle](https://wigle.net)                                         | WiFi reconnaissance. Be careful not to zoom out, or you will quickly run out of quota!   |   🟢   |   ➖    |
 
@@ -124,15 +120,18 @@ Identity OSINT is the art of crossing pieces of information together to track an
 | [Epieos](https://epieos.com)                       | Email and phone OSINT platform.                                                   |   🟢   |   ✅    |
 | [Facecheck](https://facecheck.id)                  | Face recognition done on social media.                                            |   🟢   |   ❔    |
 | [Hunter](https://hunter.io)                        | Finds email formats issued by a company.                                          |   🟠   |   ❔    |
+| [IDCrawl](https://www.idcrawl.com)                 | Checks username availability across different social media.                       |   🟢   |   ✅    |
 | [Lampyre](https://lampyre.io)                      | Centralizes and links accounts together.                                          |   🔴   |   ❔    |
 | [Maltego](https://www.maltego.com)                 | Centralizes and links accounts together.                                          |   🟠   |   ❔    |
 | [Namechk](https://namechk.com)                     | Verifies the availability of a username on different platforms.                   |   🟢   |   ✅    |
 | [OSINT.industries](https://osint.industries)       | Global identity OSINT platform.                                                   |   🔴   |   ❔    |
 | [OSINT.ly](https://osint.ly)                       | Global identity OSINT platform.                                                   |   🟠   |   ✨    |
+| [OSINTScan](https://www.osintscan.app/)            | Username search across platforms.                                                 |   🟢   |   ✨    |
 | [Phonebook](https://phonebook.cz)                  | Despite the name, email addresses linked to a domain. Requires an intelx account. |   🟠   |   ❔    |
 | [Social Searcher](https://www.social-searcher.com) | Basic page finder based on username.                                              |   🟢   |   ❌    |
 | [SpiderFoot](https://spiderfoot.tools)             | Username, email and IP address search engine.                                     |   🟢   |   ✨    |
 | [TinEye](https://tineye.com)                       | Inverse image search specialized in finding the base image of photoshopped ones.  |   🟢   |   ❔    |
+| [UserSearch](https://usersearch.org)               | Username search across platforms.                                                 |   🟢   |   ➖    |
 | [WhatsMyName](https://whatsmyname.app)             | Username search across platforms.                                                 |   🟢   |   ➖    |
 
 #### Zodiac signs
