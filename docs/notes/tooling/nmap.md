@@ -5,6 +5,10 @@
 Network enumeration and scanning tool.
 Scans the network to discover hosts and services.
 
+```bash
+nmap [OPTIONS] target_ip
+```
+
 ## Top Options
 
 - `-A` : Aggressive.

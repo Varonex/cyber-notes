@@ -5,6 +5,10 @@
 Offline password cracking utility.
 Features lots of utility tools (`*2john`) to convert anything to exploitable and crackable hash.
 
+```bash
+john [OPTIONS] file
+```
+
 ## Top Options
 
 - `--fork=[n]` : Fork processes to fasten the crack.
@@ -15,9 +19,6 @@ Features lots of utility tools (`*2john`) to convert anything to exploitable and
 - `--rules[=[r]]` : Ruleset to test.
 - `--show` : Shows cracked hashes from a file.
 - `-w=[f]`, `--wordlist=[f]` : Wordlist.
-## Usage
-
-`john [OPTIONS] file.txt`
 
 ### File format
 

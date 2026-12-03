@@ -4,6 +4,10 @@
 
 Quick HTTP client utility. Creates various types of requests and receive their response.
 
+```bash
+curl [OPTIONS] target_url
+```
+
 ## Top Options
 
 - `-d [d]` : Data (in body).
