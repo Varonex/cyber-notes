@@ -11,7 +11,10 @@ theme:
     name: material
     language: en
 
-  # Couleurs.
+    font:
+        code: JetBrains Mono
+
+    # Couleurs.
     palette:
         # Thème clair.
         - media: "(prefer-color-scheme: light)"
@@ -30,7 +33,7 @@ theme:
             icon: material/brightness-4
             name: Switch to light theme
 
-  # Contenu du site.
+    # Contenu du site.
     features:
         # Navigation avancée.
         - navigation.indexes
