@@ -19,7 +19,7 @@ Scans the network to discover hosts and services.
 - `-p [p]` : Port range to scan. Can be fixed (`80`, `80,443`), a range (`1-1023`) or exhaustive (`-`).
 
 - `-Pn` : No ping scan.
-- `-PA/PS/PU[p]` : TCP **A**cknowledge, **S**yn, **U**dp ping scan with port discovery.
+- `-PA/PS/PU[p]` : TCP **A**cknowledge, **S**yn, **U**dp ping scan for host discovery.
 
 - `-sA/sF/sN/sS/sT/` : TCP **A**cknowledge, **F**in, **Null**, **S**yn, or Connect scan.
 - `-sL` : List scan.
