@@ -23,16 +23,6 @@ john [OPTIONS] file
 - `--show` : Shows cracked hashes from a file.
 - `-w=[f]`, `--wordlist=[f]` : Wordlist.
 
-### File format
-
-```bash
-user:hash
-
-# Or
-
-hash
-```
-
 ## Formats
 
 > **Goal** : Precise which hash algorithm must be used to crack.
