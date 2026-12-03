@@ -5,7 +5,7 @@
 Offline password cracking utility.
 Features lots of utility tools (`*2john`) to convert anything to exploitable and crackable hash.
 
-## Top options
+## Top Options
 
 - `--fork=[n]` : Fork processes to fasten the crack.
 - `--format=[f]` : Format to use.

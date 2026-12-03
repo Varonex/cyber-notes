@@ -5,7 +5,7 @@
 Network enumeration and scanning tool.
 Scans the network to discover hosts and services.
 
-## Top options
+## Top Options
 
 - `-A` : Aggressive.
 - `-e [e]` : Output interface.
