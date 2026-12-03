@@ -180,7 +180,7 @@ nav:
         - Certipy: notes/tooling/certipy.md
         - Coercer: notes/tooling/coercer.md
         - Curl: notes/tooling/curl.md
-        - DirBuster: notes/tooling/dirbuster.md
+        - Dirb: notes/tooling/dirb.md
         - DonPapi: notes/tooling/donpapi.md
         - Enum4Linux: notes/tooling/enum4linux.md
         - Ffuf: notes/tooling/ffuf.md
