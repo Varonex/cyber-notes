@@ -9,6 +9,9 @@ Features lots of utility tools (`*2john`) to convert anything to exploitable and
 john [OPTIONS] file
 ```
 
+!!! tip "Cache"
+	John stores its cache in `~/.john`. You can remove this folder to get back to a fresh start, especially `~/.john/john.pot`.
+
 ## Top Options
 
 - `--fork=[n]` : Fork processes to fasten the crack.
