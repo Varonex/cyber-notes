@@ -6,6 +6,9 @@ SQLi finder and exploit tool.
 sqlmap -u http://target [OPTIONS]
 ```
 
+!!! tip "Cache"
+	SQLMap stores its cache in `~/.local/share/sqlmap/output`. You can remove this folder to get back to a fresh start.
+
 ## Top Options
 
 - `-u [t]` : Set target URL.
