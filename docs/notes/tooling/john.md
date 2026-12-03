@@ -18,7 +18,7 @@ john [OPTIONS] file
 - `--format=[f]` : Format to use.
 - `--incremental` : Incremental. Only if despaired.
 - `--list=WHAT` : Lists all available values of an option (eg `--list=formats` to show all hash formats, `--list=rules` to list all rules, ...).
-- `--pot=[f]` : Redirect the pot entries to somewhere else.
+- `--pot=[f]` : Redirect the pot entries to somewhere else. Do `--pot=/dev/null` to not save anything.
 - `--rules[=[r]]` : Ruleset to test.
 - `--show` : Shows cracked hashes from a file.
 - `-w=[f]`, `--wordlist=[f]` : Wordlist.
@@ -33,7 +33,7 @@ user:hash
 hash
 ```
 
-### Formats
+## Formats
 
 > **Goal** : Precise which hash algorithm must be used to crack.
 
@@ -52,7 +52,7 @@ Top formats :
 !!! warning "Always remember to precise the hash format !"
 	John will use the easiest format to crack, or even not guess the proper format. Use the different formats at your advantage to make sure it will work with the proper algorithm.
 
-### Wordlist
+## Wordlist
 
 > **Goal** : Use a custom wordlist.
 
@@ -61,7 +61,7 @@ john -w=wordlist file.txt
 john --wordlist=wordlist file.txt
 ```
 
-### Showing the result
+## Showing the result
 
 > **Goal** : Show the cracked passwords.
 
@@ -72,7 +72,7 @@ john --format=... --show file.txt
 # ...
 ```
 
-### Showing metadata
+## Showing metadata
 
 > **Goal** : Gather intel on what happened during the crack.
 
@@ -84,15 +84,6 @@ john --show=formats file.txt
 john --show=invalid file.txt
 ```
 
-## Cleaning the cache
-
-> **Goal** : Clean the cache to recrack files.
-
-```bash
-rm ~/.john/john.pot
-```
-
-You can also use `--pot=/dev/null` to redirect the pot to nowhere.
 ## Extractors
 
 Extractors exist to produce exploitable hashes from different contexts. The most common ones are:
