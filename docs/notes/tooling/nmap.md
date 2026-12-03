@@ -31,7 +31,7 @@ nmap [OPTIONS] target_ip
 - `-sU` : UDP scan (very long).
 - `-sV` : Service and version scan.
 
-  `-T [L]` : Timeframe. 0 being slow (less noisy), and 5 being very fast (a lot of noise). Above 3 can become error-prone.
+  `-T {0,5}` : Timeframe. 0 being slow (less noisy), and 5 being very fast (a lot of noise). Above 3 can become error-prone.
 - `--top-ports [n]` : Scans the `n` top ports.
 
 !!! tip "Phases"
