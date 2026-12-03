@@ -147,6 +147,8 @@ Client                                                     Server
    |                                                          |  
    +----- [ACK], Seq=a+1, Ack=b+1 --------------------------->|  
    |                                                          |  
+   |===== Fully closed =======================================|  
+   |                                                          |  
 ```
 
 ### Unavailable port
@@ -160,6 +162,8 @@ Client                                                     Server
    |                                                          |  
    |<---- [RST, ACK], Seq=0, Ack=1 ---------------------------+  
    |                                                          |  
+   |===== No connection ======================================|  
+   |                                                          |  
 ```
 
 ### Brutal interruption
@@ -170,5 +174,7 @@ The connection got closed abruptly. Symmetrical depending on who closed the conn
 Client                                                     Server
    |                                                          |  
    |<---- [RST, ACK], Seq=a, Ack=b ---------------------------+  
+   |                                                          |  
+   |===== Fully closed =======================================|  
    |                                                          |  
 ```
