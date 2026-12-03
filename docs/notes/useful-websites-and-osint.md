@@ -26,6 +26,13 @@
 | [Tor Project](https://torproject.org)          | Web browser well known to have great anonymity, especially when it comes to accessing the dark net. |   🟢   |   ✅    |
 | [YopMail](https://yopmail.com)                 | Customizable temporary email address.                                                               |   🟢   |   ✨    |
 
+## Archiving
+
+| Website name                               | Description              | Access | Rating |
+| ------------------------------------------ | ------------------------ | :----: | :----: |
+| [Archive.today](https://archive.today)     | Online archive platform. |   🟢   |   ✅    |
+| [Wayback Machine](https://web.archive.org) | Wayback machine.         |   🟢   |   ✨    |
+
 ## Code
 
 | Website name                                  | Description                                   | Access | Rating |
@@ -36,6 +43,14 @@
 | [JS Deobfuscator](https://jsdeobfuscator.com) | JS deobfuscator.                              |   🟢   |   ✨    |
 | [Wandbox](https://wandbox.org/)               | Online programming playground.                |   🟢   |   ✨    |
 | [Webhook](https://webhook.site)               | Free online webhook creator.                  |   🟢   |   ✅    |
+
+## Diagrams & Documentation
+
+| Website name                        | Description                     | Access | Rating |
+| ----------------------------------- | ------------------------------- | :----: | :----: |
+| [AsciiFlow](https://asciiflow.com)  | Online ascii art diagram maker. |   🟢   |   ✨    |
+| [DrawIO](https://app.diagrams.net/) | Online free diagram drawing.    |   🟢   |   ✅    |
+| [Textik](https://textik.com)        | Online ascii art diagram maker. |   🟢   |   ✨    |
 
 ## Encoding & Decoding
 
@@ -89,7 +104,6 @@ Technical OSINT consists of passively finding information about anything related
 
 | Website name                                                       | Description                                                                              | Access | Rating |
 | ------------------------------------------------------------------ | ---------------------------------------------------------------------------------------- | :----: | :----: |
-| [Archive](https://web.archive.org)                                 | Web archive. If the desired page was archived, then the content will be available there. |   🟢   |   ✨    |
 | [BuiltWith](https://builtwith.com)                                 | Gives out the frameworks that were used to create a website.                             |   🟢   |   ✅    |
 | [Censys](https://platform.censys.io/home)                          | Endpoint research with filters **with** vulnerability research.                          |   🟢   |   ✨    |
 | [CriminalIP](https://search.criminalip.io)                         | Endpoint research with filters.                                                          |   🟡   |   ❔    |

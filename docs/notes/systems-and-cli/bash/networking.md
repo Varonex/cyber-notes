@@ -35,15 +35,15 @@
 
 ## TCP/UDP
 
-| Command   | Description | Notable options |
-| --------- | ----------- | --------------- |
-| `nc`      |             |                 |
-| `ncat`    |             |                 |
-| `netstat` |             |                 |
-| `ss`      |             |                 |
-| `openssl` |             |                 |
-| `tcpdump` |             |                 |
-| `tshark`  |             |                 |
+| Command   | Description                                                                                        | Notable options |
+| --------- | -------------------------------------------------------------------------------------------------- | --------------- |
+| `nc`      | Simple TCP/UDP unencrypted server.                                                                 |                 |
+| `ncat`    | Modern netcat implementation, handled my nmap. Can use SSL/TLS encryption alongside other options. |                 |
+| `netstat` |                                                                                                    |                 |
+| `ss`      | Modern alternative to netstat.                                                                     |                 |
+| `openssl` |                                                                                                    |                 |
+| `tcpdump` |                                                                                                    |                 |
+| `tshark`  |                                                                                                    |                 |
 
 ## HTTP
 

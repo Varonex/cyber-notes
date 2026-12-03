@@ -163,12 +163,12 @@ nav:
             - Basics: notes/todo.md
             - x86_64: notes/todo.md
         - Bash:
-            - Awk: notes/systems-and-cli/bash/awk.md
             - Basics: notes/systems-and-cli/bash/basics.md
-            - Networking: notes/systems-and-cli/bash/networking.md
-            - Process: notes/systems-and-cli/bash/process.md
             - Scripting: notes/systems-and-cli/bash/scripting.md
             - "Users & Permissions": notes/systems-and-cli/bash/users-and-permissions.md
+            - Networking: notes/systems-and-cli/bash/networking.md
+            - Process: notes/systems-and-cli/bash/process.md
+            - Awk: notes/systems-and-cli/bash/awk.md
         - Docker:
             - "Docker CLI": notes/systems-and-cli/docker/docker-cli.md
             - "Docker-compose": notes/systems-and-cli/docker/docker-compose.md

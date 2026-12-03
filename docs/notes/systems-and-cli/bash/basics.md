@@ -48,6 +48,9 @@
 	- `{a..z..2}` would be from a to z with a step of 2.
 	- `{05..00..-1}` would be from 5 to 0, with an extra padding.
 
+!!! tip "Online wiki"
+	[ExplainShell](https://explainshell.com) is an online manpage for any command you can think of. Useful to have quick summaries on what a command does, if there is no man entry or no clear description.
+
 ## Handling a stream
 
 ### Reading from a stream
