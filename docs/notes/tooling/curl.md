@@ -11,6 +11,7 @@ Quick HTTP client utility. Creates various types of requests and receive their r
 - `-H [v]` : Pass a custom value string.
 - `-I` : Show **only** the header.
 - `-i` : Show header.
+- `-L` : Follow redirections.
 - `--mail-from [a]` : FROM mail address for SMTP.
 - `--mail-to [a]` : TO mail address for SMTP.
 - `-s` : Silent.
