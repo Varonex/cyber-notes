@@ -145,7 +145,7 @@ Identity OSINT is the art of crossing pieces of information together to track an
 | [Social Searcher](https://www.social-searcher.com) | Basic page finder based on username.                                              |   🟢   |   ❌    |
 | [SpiderFoot](https://spiderfoot.tools)             | Username, email and IP address search engine.                                     |   🟢   |   ✨    |
 | [TinEye](https://tineye.com)                       | Inverse image search specialized in finding the base image of photoshopped ones.  |   🟢   |   ❔    |
-| [UserSearch](https://usersearch.org)               | Username search across platforms.                                                 |   🟢   |   ➖    |
+| [UserSearch](https://usersearch.com/)               | Username research; some searches need no account, full access requires an account and premium data is paid.                                                 |   🟠   |   ➖    |
 | [WhatsMyName](https://whatsmyname.app)             | Username search across platforms.                                                 |   🟢   |   ➖    |
 
 #### Zodiac signs
