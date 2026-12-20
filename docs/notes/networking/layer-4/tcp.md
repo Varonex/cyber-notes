@@ -178,3 +178,11 @@ Client                                                     Server
    |===== Fully closed =======================================|  
    |                                                          |  
 ```
+
+## Attack types
+
+- **SYN flooding (DoS)** : sending a massive amount of `SYN` packets (often with spoofed IPs) without completing the 3-way handshake, exhausting the server's half-open connection queue (backlog).
+- **TCP RST injection** : sending a forged `RST` packet matching the connection's 4-tuple and sequence number to abruptly tear down an active session.
+- **TCP session hijacking** : predicting or sniffing the sequence/acknowledgment numbers to inject malicious payloads into an established TCP connection.
+- **Stealth / flag scanning** : crafting abnormal flag combinations (e.g., `SYN` half-open, `FIN`, `NULL`, `Xmas`) to enumerate open ports and infer firewall rules.
+- **Slowloris (application-assisted)** : keeping many TCP connections open by sending partial HTTP headers very slowly, exhausting the server's connection pool with minimal bandwidth.
