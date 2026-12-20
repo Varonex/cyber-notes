@@ -64,3 +64,12 @@ Ethernet frame for cabled connections.
 | Ethernet Type              | 2B       | Type of ethernet packet.                                                                        | `<= 0x05DC`: IEEE 802.3 frame. Contains the size of the data segment<br><br>`>= 0x0600`: Ethernet II frame. Contains the encapsulated type of the frame<br><br>`0x0800`: IPv4<br>`0x0806`: ARP<br>`0x86DD`: IPv6<br>`0x888E`: NAC<br>`0x8100`: VLAN tag<br>`0x0842`: Wake-on-LAN |
 | Data                       | 46-1500B | The data segment of the frame. Padding can be added if necessary.                               | /                                                                                                                                                                                                                                                                                |
 | F(rame) C(heck) S(equence) | 4B       | CRC algorithm to check error transmissions.                                                     | CRC-32                                                                                                                                                                                                                                                                           |
+
+## Attack types
+
+- **MAC spoofing** : forging the source MAC address to impersonate a trusted device, bypass MAC filtering, or inherit another host's DHCP lease/VLAN.
+- **MAC flooding (CAM table overflow)** : sending massive numbers of frames with random source MAC addresses to fill up the switch's CAM table, forcing it into fail-open mode (acting like a hub and broadcasting traffic to all ports).
+- **VLAN hopping** : bypassing VLAN segmentation to reach unauthorized networks.
+  - **Switch spoofing** : sending forged DTP (Dynamic Trunking Protocol) frames to negotiate a trunk link with a switch port.
+  - **Double tagging** : crafting a frame with two 802.1Q tags so the first switch strips the outer tag and forwards the frame with the inner tag to another VLAN.
+- **STP manipulation** : sending forged BPDUs with a lower priority to become the Root Bridge and intercept or reroute Layer 2 traffic.
