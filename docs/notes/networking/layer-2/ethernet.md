@@ -2,6 +2,8 @@
 
 Ethernet frame for cabled connections.
 
+## Header
+
 !!! note "VLAN Tag"
     The VLAN Tag is part of the 802.1Q norm about the VLAN specification. It may not be present if the computer is not linked to a VLAN, or if the frame did not get tagged as it did not need to go through any switch. See the VLAN specification.
 
