@@ -25,7 +25,7 @@ Two distinct IP versions exist : `IPv4` and `IPv6`.
 
 The first IP protocol that was used worldwide.
 
-### How it works
+### Classes
 
 | Class | Prefix     | Net ID Range                     | Base Mask                    |
 | ----- | ---------- | -------------------------------- | ---------------------------- |
@@ -128,11 +128,12 @@ The first IP protocol that was used worldwide.
 
 ### Attack types
 
-- **IP spoofing** : forging the source IP address to impersonate a trusted host or trigger reflection/amplification attacks.
-- Fragmentation attacks
-	- **Overfragmentation** : fragment packets a lot to evade IDS and other stateless security devices.
-	- **Fragment overlap** : manipulate the `Fragment Offset` values so fragments overwrite each other, exploiting differences in, how the IDS and the target OS reassemble the payload.
-- **Source routing abuse** : Using IP `Options` to force packets through an attacker-controlled path.
+- **IP spoofing** : forging the source IP address to impersonate a trusted host, bypass IP-based access controls, or trigger reflection/amplification attacks.
+- **Fragmentation attacks** : abusing IP fragmentation to bypass stateless security devices or crash target stacks.
+  - **Overfragmentation (tiny fragments)** : splitting packets into abnormally small fragments so headers or malicious payloads span multiple packets, evading IDS/firewall inspection.
+  - **Fragment overlap** : manipulating the `Fragment Offset` values so fragments overwrite each other, exploiting differences in how the IDS and the target OS reassemble the payload (e.g., Teardrop).
+- **Source routing abuse** : using IP options (Loose/Strict Source Routing) to force packets through an attacker-controlled path, bypassing routing policies or enabling asymmetric sniffing.
+- **TTL manipulation** : crafting packets with low `TTL` / `Hop Limit` values so they expire before reaching an IDS or target, or to map the network topology (e.g., traceroute-based recon, evasion).
 
 ## IPv6
 
