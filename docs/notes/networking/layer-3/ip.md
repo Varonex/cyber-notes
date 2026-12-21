@@ -35,13 +35,13 @@ The first IP protocol that was used worldwide.
 | D     | `1110xxxx` | `224.0.0.0` to `239.255.255.255` | /, considered `/4`           |
 | E     | `1111xxxx` | `240.0.0.0` to `255.255.255.255` | /, considered `/4`           |
 
-!!! warning "Reserved addresses"
+??? warning "Reserved addresses"
 	- `0.0.0.0/8` : the default/unspecified address.
 	- `127.0.0.0/8` : the loopback address (`127.0.0.1` = `localhost`).
 	- `255.255.255.255`: broadcast in the entire network, and is useful in DHCP discover requests, as the machine does not know anything about the network it is in yet.
 	- `169.254.0.0/16`: link local, doesn't get routed at all to keep packets in the network.
 
-!!! note "Behaviors"
+??? note "Behaviors"
 	- `Address & Mask = Net ID`. All 1's give the Net ID.
 	- `Address & !Mask = Host ID`.
 	- If the Host ID is full of 0's, the address is a network address.
@@ -109,10 +109,10 @@ The first IP protocol that was used worldwide.
 
 | Field                        | Length   | Description                                                                                                           | Value                                                          |
 | ---------------------------- | -------- | --------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------- |
-| Version                      | 4b       | Version 4.                                                                                                            | `0100`                                                         |
+| Version                      | 4b       | Protocol version. Version 4.                                                                                          | `0100`                                                         |
 | I(nternet) H(eader) L(ength) | 4b       | Header length. The value is multiplied by 4 to align it on 4B.                                                        | `5-15 * 4 = 20-60`                                             |
 | Type of Service              | 1B       | Defines handling priority. Now divided in two distinct parts : `DSCP` (6b) and `ECN` (2b).                            | `0x00` to `0xFF`                                               |
-| Total Length                 | 2B       | Total length. Defines the maximum IP packet size of `2^16`.                                                           | `(IHL * 4) + \|Data\|`<br>in `20-65535`                        |
+| Total Length                 | 2B       | Total length in bytes. Defines the maximum IP packet size of `2^16` bytes.                                            | `(IHL * 4) + \|Data\|`<br>in `20-65535`                        |
 | Identification               | 2B       | Unique identifier given to the initial packet. Helps the recipient in regrouping split packets back.                  | `0-65535`                                                      |
 | R(eserved)                   | 1b       | /                                                                                                                     | `0`                                                            |
 | D(on't) F(ragment)           | 1b       | If enabled, disables fragmentation.                                                                                   | `0`: Allows fragmentation.<br>`1`: Disallow fragmentation.     |
@@ -147,6 +147,8 @@ IPv4 cannot verify who actually sent a packet (source IPs are easy to fake). Pro
 ## IPv6
 
 TODO
+
+### Header
 
 <div class="packet-frame-wrapper">
     <table class="packet-frame">
@@ -193,3 +195,15 @@ TODO
         </tr>
     </table>
 </div>
+
+| Field               | Length  | Description                                                                                            | Value                                                      |
+| ------------------- | ------- | ------------------------------------------------------------------------------------------------------ | ---------------------------------------------------------- |
+| Version             | 4b      | Protocol version. Version 6.                                                                           | `0110`                                                     |
+| Traffic Class       | 1B      | Priority and congestion control (equivalent to IPv4's ToS field). Contains `DSCP` (6b) and `ECN` (2b). | `0x00` to `0xFF`                                           |
+| Flow Label          | 20b     | Tags packets receive from a source host so that routers can keep sending them via the same path.       | Set by source host                                         |
+| Payload Length      | 2B      | Data segment length in bytes. Defines the maximum IP packet size of `2^16` bytes.                      | `\|Data\|`<br>in `0-65535`                                 |
+| Next Header         | 1B      | IANA ID for the protocol encapsulated by this packet.                                                  | `0-255`<br>-`6`: TCP<br>-`17`: UDP<br>-`58`: ICMPv6<br>... |
+| Hop Limit           | 1B      | Same as IPv4's TTL. Maximum amount of hops before the packet is discarded.                             | `0-255`                                                    |
+| Source Address      | 16B     | Source address.                                                                                        | IP                                                         |
+| Destination Address | 16B     | Destination address.                                                                                   | IP                                                         |
+| Data                | Varying | The data segment of the packet.                                                                        | /                                                          |
