@@ -2,6 +2,9 @@
 
 ARP is used to map `MAC` and `IPv4` addresses altogether via broadcasts and answers. Switches can save DHCP results to verify the validity of an ARP request, by building an internal table.
 
+!!! danger "Implicit Trust"
+	Because ARP is stateless and built on implicit trust, spoofing is trivial unless protections like **DHCP Snooping** and **Dynamic ARP Inspection (DAI)** are enabled on the switches. This also makes ARP fragile to tamper with, as a single forged reply can easily break local connectivity or redirect traffic across the LAN.
+
 ## Header
 
 <div class="packet-frame-wrapper">
@@ -67,11 +70,66 @@ ARP is used to map `MAC` and `IPv4` addresses altogether via broadcasts and answ
 
 ## Patterns
 
-TODO
+### ARP Request/Reply
+
+Machine A broadcasts to everyone, and a single machine answers :
+
+```plaintext
+C      A                                                          B
+|      |                                                          |
+|<-----+----- [Req], OPER=1 --------+---------------------------->|
+|      |      SHA=MAC_A             | SPA=IP_A                    |
+|      |      THA=00:00:00:00:00:00 | TPA=IP_B                    |
+|      |                                                          |
+|      |<---- [Rep], OPER=2 --------------------------------------+
+|      |      SHA=MAC_B | SPA=IP_B                                |
+|      |      THA=MAC_A | TPA=IP_A                                |
+|      |                                                          |
+|      |===== MAC Address referenced =============================|
+|      |                                                          |
+```
+
+### ARP Probe
+
+Check if an IP address is taken. `SPA` is `0.0.0.0` to avoid filling the cache of other devices :
+
+```plaintext
+C      A                                                          B
+|      |                                                          |
+|<-----+----- [Req], OPER=1 --------+---------------------------->|
+|      |      SHA=MAC_A             | SPA=0.0.0.0                 |
+|      |      THA=00:00:00:00:00:00 | TPA=IP_X                    |
+|      |                                                          |
+|      |===== IP Address X available (if no answer) ==============|
+|      |                                                          |
+|      |<---- [Rep], OPER=2 --------------------------------------+
+|      |      SHA=MAC_B | SPA=IP_X                                |
+|      |      THA=MAC_A | TPA=0.0.0.0                             |
+|      |                                                          |
+|      |===== IP Address X unavailable ===========================|
+|      |                                                          |
+```
+
+### Gratuitous ARP
+
+A device reminds everyone else their MAC/IP correlation :
+
+```plaintext
+C      A                                                          B
+|      |                                                          |
+|<-----+----- [Req/Rep], OPER=1 or 2 ---------------------------->|
+|      |      SHA=MAC_A             | SPA=IP_A                    |
+|      |      THA=00:00:00:00:00:00 | TPA=IP_A (SPA == TPA)       |
+|      |      (or ff:ff:ff:ff:ff:ff)                              |
+|      |                                                          |
+```
+
+!!! tip "ARP Poisoning"
+	As ARP is based on implicit trust, GARP can be used to easily spoof anyone !
 
 ## Attack types
 
-- **ARP spoofing (ARP poisoning)** : sending forged ARP replies to associate the attacker's MAC address with another host's IP (typically the gateway).
+- **ARP spoofing (ARP poisoning)** : sending forged ARP replies to associate the attacker's MAC address with another host's IP (typically the gateway). Gratuitous ARP can also be used to spoof any computer easily, without waiting for a reply from any other hosts.
   - **Man-in-the-Middle (MitM)** : poisoning both the victim and the gateway so all traffic passes through the attacker.
   - **Denial of Service (DoS)** : associating a target's IP with a non-existent or unrouted MAC address (blackholing traffic).
 - **ARP flooding / cache exhaustion** : sending large volumes of unsolicited ARP requests/replies to overwhelm a host's or switch's ARP cache and degrade performance.
