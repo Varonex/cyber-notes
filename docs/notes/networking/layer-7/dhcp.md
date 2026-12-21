@@ -240,3 +240,21 @@ Client                    Relay (Router)                               Server
   |      yiaddr=IP_X            |                                         |  
   |                             |                                         |  
 ```
+
+## Attack Type
+
+* **DHCP Starvation** : L'attaquant inonde le serveur de requêtes `DISCOVER` avec de fausses adresses MAC (`chaddr`, l'identifiant matériel du client dans le paquet DHCP) pour vider tout le stock d'adresses IP disponibles. Cela bloque les nouveaux arrivants (déni de service) et permet souvent de préparer l'attaque suivante.
+* **Rogue DHCP Server** : Un faux serveur DHCP, placé par l'attaquant sur le réseau, répond plus vite que le vrai. Il attribue aux victimes une fausse passerelle ou un faux serveur DNS afin de faire passer leur trafic par sa propre machine (*Man-in-the-Middle*, interception de trafic).
+* **Option Injection** : Via ce faux serveur, l'attaquant envoie des options DHCP piégées, comme l'option `#6` (serveur DNS), l'option `#121` (routes statiques vers des réseaux) ou l'option `#252` (WPAD, un mécanisme de configuration automatique de proxy), pour rediriger facilement le trafic des victimes.
+* **DHCP Spoofing (`chaddr` Mismatch)** : L'attaquant envoie un paquet avec une vraie adresse MAC sur la trame réseau, mais inscrit une autre adresse MAC dans le champ `chaddr` du message DHCP. Cela permet de contourner certaines protections basiques du switch.
+* **Forged `RELEASE` / `DECLINE`** : L'attaquant usurpe l'identité d'une victime pour envoyer un message `RELEASE` (libérer volontairement son bail IP) ou `DECLINE` (signaler un conflit d'IP), ce qui déconnecte la victime ou force le serveur à bloquer son adresse.
+
+## Resilience
+
+* **DHCP Snooping** : Une fonction de sécurité du switch qui sépare les ports en deux types : les ports *trusted* (de confiance, reliés au vrai serveur DHCP) et les ports *untrusted* (clients). Seuls les ports *trusted* ont le droit de répondre avec un `OFFER`, un `ACK` ou un `NAK`.
+* **Port Security & Rate-Limiting** : Le *Port Security* limite le nombre d'adresses MAC autorisées sur une prise réseau, tandis que le *rate-limiting* plafonne le nombre de requêtes DHCP par seconde. Les deux ensemble bloquent efficacement le *DHCP Starvation*.
+* **Vérification L2 / `chaddr`** : Le switch vérifie que l'adresse MAC source de la trame Ethernet (couche 2) est exactement la même que celle inscrite dans le champ `chaddr` du paquet DHCP, empêchant le *spoofing*.
+* **IP Source Guard (IPSG)** : En s'appuyant sur la table de correspondance (*binding table*, qui associe chaque IP à une MAC et un port) créée par le *DHCP Snooping*, le switch bloque tout trafic sortant d'un client qui utiliserait une autre IP que celle qui lui a été attribuée.
+* **Dynamic ARP Inspection (DAI)** : Le switch utilise la même table de correspondance pour vérifier les paquets ARP (résolution IP vers MAC), ce qui évite les attaques de spoofing souvent combinées aux attaques DHCP.
+* **802.1X** : Un mécanisme d'authentification directement au niveau du port réseau qui oblige chaque machine ou utilisateur à prouver son identité avant même de pouvoir communiquer sur le LAN.
+* **Sécurité des couches supérieures** : Désactiver WPAD sur les postes clients et activer des protocoles chiffrés ou signés comme DNSSEC (signature des réponses DNS), DoH/DoT (DNS chiffré) et TLS (chiffrement web) limite fortement les dégâts en cas de redirection.
