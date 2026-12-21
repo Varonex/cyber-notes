@@ -129,7 +129,16 @@ C      A                                                          B
 
 ## Attack types
 
-- **ARP spoofing (ARP poisoning)** : sending forged ARP replies to associate the attacker's MAC address with another host's IP (typically the gateway). Gratuitous ARP can also be used to spoof any computer easily, without waiting for a reply from any other hosts.
-  - **Man-in-the-Middle (MitM)** : poisoning both the victim and the gateway so all traffic passes through the attacker.
-  - **Denial of Service (DoS)** : associating a target's IP with a non-existent or unrouted MAC address (blackholing traffic).
-- **ARP flooding / cache exhaustion** : sending large volumes of unsolicited ARP requests/replies to overwhelm a host's or switch's ARP cache and degrade performance.
+- **ARP spoofing (ARP poisoning)** : Sending fake ARP replies to link the attacker's MAC address to someone else's IP (usually the gateway). **Gratuitous ARP** (an unsolicited broadcast announcing an IP-to-MAC mapping) can do this to any host without waiting for a request.
+  - **Man-in-the-Middle (MitM)** : Poisoning both the victim and the gateway so all traffic secretly passes through the attacker.
+  - **Denial of Service (DoS)** : Linking a target's IP to a fake/dead MAC address so its traffic gets dropped.
+- **ARP flooding / cache exhaustion** : Spamming fake ARP requests/replies to fill up a host's or switch's ARP cache (the temporary IP-to-MAC table) and slow down the network.
+
+## Resilience
+
+ARP has no built-in security (no auth, no memory). Protections must come from the switch:
+
+- **Dynamic ARP Inspection (DAI) + DHCP Snooping** : The switch builds a trusted `IP / MAC / Port` table from valid DHCP leases (DHCP Snooping) and drops any ARP packet that doesn't match it (DAI).
+- **Static ARP entries** : Manually locking important IPs (like the gateway) to a MAC address. Only practical on small networks.
+- **Port Security** : Limits how many MAC addresses a switch port can accept, blocking ARP flooding.
+- **VLANs (Virtual LANs)** : Splits the network into smaller isolated groups so spoofing affects fewer devices.

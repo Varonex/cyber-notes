@@ -181,8 +181,17 @@ Client                                                     Server
 
 ## Attack types
 
-- **SYN flooding (DoS)** : sending a massive amount of `SYN` packets (often with spoofed IPs) without completing the 3-way handshake, exhausting the server's half-open connection queue (backlog).
-- **TCP RST injection** : sending a forged `RST` packet matching the connection's 4-tuple and sequence number to abruptly tear down an active session.
-- **TCP session hijacking** : predicting or sniffing the sequence/acknowledgment numbers to inject malicious payloads into an established TCP connection.
-- **Stealth / flag scanning** : crafting abnormal flag combinations (e.g., `SYN` half-open, `FIN`, `NULL`, `Xmas`) to enumerate open ports and infer firewall rules.
-- **Slowloris (application-assisted)** : keeping many TCP connections open by sending partial HTTP headers very slowly, exhausting the server's connection pool with minimal bandwidth.
+- **SYN flooding (DoS)** : Spamming **SYN** packets (the flag starting a TCP handshake), often with fake IPs, without finishing the **3-way handshake** — filling up the server's **backlog** (queue of half-open connections).
+- **TCP RST injection** : Sending a fake **RST** packet (reset flag that kills a connection) matching the session's **4-tuple** (source/destination IP and port) and sequence number to drop an active connection.
+- **TCP session hijacking** : Sniffing or guessing **sequence/ack numbers** (byte counters tracking data order) to inject fake data into an open TCP connection.
+- **Stealth / flag scanning** : Sending abnormal flag combinations (**SYN**, **FIN**, **NULL**, **Xmas**) to find open ports and infer firewall rules.
+- **Slowloris (application-assisted)** : Keeping many TCP connections open by sending partial HTTP headers very slowly, draining the server's connection pool (max simultaneous connections).
+
+## Resilience
+
+TCP handles lost packets well, but its handshake can be abused to exhaust memory or hijack a session:
+
+- **SYN cookies** : The server packs connection info into the `SYN-ACK` sequence number instead of allocating memory until the 3-way handshake finishes (stops SYN floods).
+- **Random ISN (Initial Sequence Number)** : Using unpredictable starting sequence numbers makes hijacking or blind RST injection nearly impossible.
+- **TCP-AO (RFC 5925)** : Cryptographically signs TCP segments to prove who sent them (mostly used for **BGP** internet routing).
+- **Reverse proxies / rate limiting** : Intermediate servers that absorb floods and drop malformed packets before they hit the application.

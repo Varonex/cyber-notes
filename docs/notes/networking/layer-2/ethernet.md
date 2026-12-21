@@ -69,9 +69,18 @@ Ethernet frame for cabled connections.
 
 ## Attack types
 
-- **MAC spoofing** : forging the source MAC address to impersonate a trusted device, bypass MAC filtering, or inherit another host's DHCP lease/VLAN.
-- **MAC flooding (CAM table overflow)** : sending massive numbers of frames with random source MAC addresses to fill up the switch's CAM table, forcing it into fail-open mode (acting like a hub and broadcasting traffic to all ports).
-- **VLAN hopping** : bypassing VLAN segmentation to reach unauthorized networks.
-  - **Switch spoofing** : sending forged DTP (Dynamic Trunking Protocol) frames to negotiate a trunk link with a switch port.
-  - **Double tagging** : crafting a frame with two 802.1Q tags so the first switch strips the outer tag and forwards the frame with the inner tag to another VLAN.
-- **STP manipulation** : sending forged BPDUs with a lower priority to become the Root Bridge and intercept or reroute Layer 2 traffic.
+- **MAC spoofing** : Faking a source MAC address to impersonate a trusted device, bypass MAC filtering, or steal another host's DHCP lease (temporary IP assignment) or VLAN.
+- **MAC flooding (CAM table overflow)** : Spamming random source MAC addresses until the switch's CAM table (the memory mapping MACs to physical ports) is full. The switch then acts like a hub and broadcasts traffic to every port.
+- **VLAN hopping** : Breaking out of your VLAN to reach unauthorized networks.
+  - **Switch spoofing** : Sending fake **DTP (Dynamic Trunking Protocol)** frames (a Cisco protocol that negotiates trunk links) to trick a switch port into carrying all VLANs.
+  - **Double tagging** : Adding two **802.1Q** tags (the header that identifies a VLAN) so the first switch strips the outer tag and forwards the frame to the inner VLAN.
+- **STP manipulation** : Sending fake **BPDUs** (switch control messages used to prevent network loops) with a lower priority to become the **Root Bridge** (the central reference switch) and reroute L2 traffic.
+
+## Resilience
+
+Standard Ethernet has no encryption or auth. Protections live on the switch:
+
+- **Port Security (802.1X / MAC limiting)** : Forces devices to authenticate before accessing the port (**802.1X**) and caps allowed MAC addresses to stop CAM table overflows.
+- **VLAN hopping protections** : Disable DTP, force static access ports, and stop using VLAN `1` as the native VLAN (the default untagged VLAN on trunk links).
+- **BPDU Guard & Root Guard** : Shuts down ports receiving unexpected BPDUs and blocks rogue switches from taking over STP (Spanning Tree Protocol).
+- **MACsec (IEEE 802.1AE)** : Optional L2 encryption and integrity check directly between two connected devices.

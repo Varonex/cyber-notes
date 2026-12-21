@@ -128,12 +128,21 @@ The first IP protocol that was used worldwide.
 
 ### Attack types
 
-- **IP spoofing** : forging the source IP address to impersonate a trusted host, bypass IP-based access controls, or trigger reflection/amplification attacks.
-- **Fragmentation attacks** : abusing IP fragmentation to bypass stateless security devices or crash target stacks.
-  - **Overfragmentation (tiny fragments)** : splitting packets into abnormally small fragments so headers or malicious payloads span multiple packets, evading IDS/firewall inspection.
-  - **Fragment overlap** : manipulating the `Fragment Offset` values so fragments overwrite each other, exploiting differences in how the IDS and the target OS reassemble the payload (e.g., Teardrop).
-- **Source routing abuse** : using IP options (Loose/Strict Source Routing) to force packets through an attacker-controlled path, bypassing routing policies or enabling asymmetric sniffing.
-- **TTL manipulation** : crafting packets with low `TTL` / `Hop Limit` values so they expire before reaching an IDS or target, or to map the network topology (e.g., traceroute-based recon, evasion).
+- **IP spoofing** : Faking the source IP address to impersonate a trusted host, bypass IP rules, or launch reflection attacks (tricking third-party servers into replying to the victim).
+- **Fragmentation attacks** : Abusing IP packet splitting to slip past firewalls or **IDS** (Intrusion Detection Systems, which monitor traffic for attacks) or crash a target.
+  - **Overfragmentation (tiny fragments)** : Splitting packets into abnormally small pieces to hide headers/payloads from inspection.
+  - **Fragment overlap** : Tweaking the **Fragment Offset** (the field telling the receiver where each piece fits) so fragments overwrite each other and confuse the OS during reassembly (e.g., **Teardrop**).
+- **Source routing abuse** : Using IP options (**Loose/Strict Source Routing**) to force packets through an attacker-controlled path.
+- **TTL manipulation** : Setting a low **TTL / Hop Limit** (router counter that stops packets from looping forever) so packets expire before reaching an IDS, or to map the network (e.g., traceroute recon).
+
+### Resilience
+
+IPv4 cannot verify who actually sent a packet (source IPs are easy to fake). Protections rely on filtering and extra layers:
+
+- **BCP 38 / uRPF (Unicast Reverse Path Forwarding)** : Router check that drops packets arriving on an interface that doesn't match their source IP.
+- **Fragmentation filtering** : Firewalls reassemble or drop abnormal/overlapping fragments before they reach the target.
+- **ICMP rate limiting** : Limits or blocks unnecessary **ICMP** messages (diagnostic/error traffic like `ping` or Redirects) to stop floods and scans.
+- **IPsec** : Protocol suite that adds real L3 encryption and authentication when enabled (commonly used in VPNs).
 
 ## IPv6
 

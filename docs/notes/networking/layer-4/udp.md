@@ -110,6 +110,15 @@ Client                                                     Server
 
 ## Attack types
 
-- **UDP flooding (DoS)** : sending a high volume of UDP packets to random or targeted ports, forcing the host to consume resources processing them and replying with `ICMP Port Unreachable` messages.
-- **Amplification / reflection attacks** : spoofing the victim's source IP and sending small queries to open UDP servers (e.g., DNS, NTP, Memcached, SSDP) so they flood the victim with much larger responses.
-- **UDP spoofing / packet injection** : since UDP is connectionless and stateless, trivially forging the source IP/port to inject arbitrary datagrams into trusting services.
+- **UDP flooding (DoS)** : Blasting UDP packets at random or specific ports so the host wastes resources handling them and replying with **ICMP Port Unreachable** errors.
+- **Amplification / reflection attacks** : Spoofing the victim's IP and sending tiny requests to open UDP services (**DNS**, **NTP**, **Memcached**, **SSDP**) so they flood the victim with much larger replies.
+- **UDP spoofing / packet injection** : Since UDP has no handshake or state, it is easy to fake the source IP/port and inject arbitrary data into trusting services.
+
+## Resilience
+
+UDP has **no built-in security or reliability** at all. Protections must live at the network or application layer:
+
+- **BCP 38 / uRPF** : Drops spoofed source IPs at the network edge to limit amplification attacks.
+- **Rate limiting / RRL (Response Rate Limiting)** : Caps how fast exposed services like DNS or NTP can reply to similar queries.
+- **Stateless challenges / cookies** : Protocols built on UDP — like **QUIC** (used by HTTP/3) and **DTLS** (TLS for UDP) — verify the client's IP is real before sending large replies.
+- **Firewalls / ACLs (Access Control Lists)** : Allow/deny rules that only keep strictly required UDP ports open.
