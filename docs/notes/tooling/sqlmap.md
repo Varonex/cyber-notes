@@ -11,6 +11,8 @@ sqlmap -u http://target [OPTIONS]
 
 ## Top Options
 
+> Initial access
+
 - `-u [t]` : Set target URL.
 
 - `--batch` : Does not prompt the user in the terminal.
@@ -23,6 +25,10 @@ sqlmap -u http://target [OPTIONS]
 - `--random-agent` : Randomizes the user agent in the generated HTTP request.
 - `--risk={1,3}` : Risk level. High levels can feature dangerous operations.
 - `--technique=[t]` : Technique tu use (see types of injections), `--technique=U` would be union-based only.
+
+***
+
+> Content listing
 
 - `-a` : Lists all.
 - `-b` : Lists DBMS banner.
@@ -37,6 +43,10 @@ sqlmap -u http://target [OPTIONS]
 - `--passwords` : DBMS roles passwords.
 - `-T [t]` : Table to enumerate.
 - `--tables` : Lists tables.
+
+***
+
+> Extra RCE
 
 - `--os-pwn` : Gives a reverse shell.
 - `--os-shell` : Gives a webshell.
