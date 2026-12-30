@@ -1,51 +1,81 @@
-# Cross Site Scripting
+# Cross-Site Scripting (XSS)
 
 --8<-- "components/legal-disclaimers.md:active"
 
-## Introduction
+Cheat sheet reference: https://portswigger.net/web-security/cross-site-scripting/cheat-sheet
 
-Cross Site Scripting (XSS) is a technique that allows attackers to run arbitrary javascript on client browsers, thanks to different entryways.
+## Core Concept
+
+Inject and execute arbitrary JavaScript in a victim's browser via unescaped input.
 
 ```html
 <input id="txt" type="text"/>
-<input id="btn" type="button" value="click me :)"/>
 <p id="res"></p>
 
 <script>
-	let txt = document.getElementById("txt");
-	let btn = document.getElementById("btn");
-	let res = document.getElementById("res");
-	
-	btn.addEventListener("click", () => {
-		// XSS : anything will be interpreted here.
-		res.innerHTML = txt.value;
-	});
+    // Vulnerable: user input is interpreted as HTML
+    res.innerHTML = txt.value;
 </script>
 ```
 
-If we type `<img src=x onerror='alert()'/>`, an alert will be ran by the browser.
+- **Payload example**: `<img src=x onerror='alert()'/>`
+- **Quick PoC functions**: `alert()`, `print()`, `confirm()`, `console.log()`
 
-- **Reflected XSS** : Manipulation of entrypoints to see direct changes on the page as is (GET/POSt requests). The value is reinjected and not escaped.
-- **Stored XSS** : Technique that uses reflected XSS, but the injection string is stored so that other clients can run it by visiting the infected page (forum posts, comments, usernames, ...).
-- **DOM-based XSS** : Alters the page to run arbitrary javascript **directly** and **only** thanks to client legitimate code. Does not go through the webserver infrastructure, so cannot be analyzed by WAFs.
+## Types of XSS
 
-- **Source** : Entrypoint to run XSS (`location.href`, `location.search`, `document.write(c)` ...).
-- **Payload** : Data to inject (`<img src=x onerror=.../>`, `<svg onload=...></>`, ...).
-- **Sink** : FInal point where XSS will be ran (`eval()`, `setTimeout()`, `setInterval()`, ...).
-  The two most common sinks are `alert()` and `print()`, as they can quickly demonstrate working XSS with no prior setup.
+| Type | Description | Goes through server? |
+| :--- | :--- | :--- |
+| **Reflected** | Payload is injected via GET/POST and immediately reflected in the response without escaping. | Yes |
+| **Stored** | Payload is saved server-side (comments, profiles, posts) and executed for every visitor. | Yes |
+| **DOM-based** | Payload is processed **only** by client-side JS, never touching the backend (bypasses server-side WAFs). | No |
 
-| Source                          | Parameters | Description                                       |
-| ------------------------------- | ---------- | ------------------------------------------------- |
-| `document.cookie`               | /          | Cookies of the current page.                      |
-| `document.documentURI` : string | /          | = `location.href`.                                |
-| `document.URL` : string         | /          | = `location.href`.                                |
-| `document.referrer` : string    | /          | Contains the URL of the previous page.            |
-| `location.hash` : string        | /          | Contains the `#` part of the url.                 |
-| `location.href` : string        | /          | Contains the complete URL.                        |
-| `location.pathname` : string    | /          | The path after the domain name.                   |
-| `location.search` : string      | /          | Contains GET params of the query.                 |
-| `window.name`                   | /          | Name of the window. Used for interdomain attacks. |
+## Sources & Sinks
+
+- **Source**: Untrusted entry point supplying attacker-controlled data.
+- **Sink**: Dangerous function/property where that data is executed or rendered as HTML/JS.
+
+### Common Sources
+
+| Source | Type | Description |
+| :--- | :--- | :--- |
+| `document.cookie` | string | Cookies of the current page. |
+| `document.documentURI` | string | Same as `location.href`. |
+| `document.URL` | string | Same as `location.href`. |
+| `document.referrer` | string | URL of the previous page. |
+| `location.hash` | string | `#` fragment part of the URL. |
+| `location.href` | string | Full URL. |
+| `location.pathname` | string | Path after the domain name. |
+| `location.search` | string | GET query string parameters. |
+| `window.name` | string | Window name (persists across navigations / inter-domain). |
+
+### Common Sinks
 
 | Sink | Parameters | Description |
-| ---- | ---------- | ----------- |
-|      |            |             |
+| :--- | :--- | :--- |
+| `document.write()` / `writeln()` | `markup` | Writes raw HTML directly into the document stream. |
+| `element.innerHTML` / `outerHTML` | `htmlString` | Parses and inserts raw HTML into the DOM. |
+| `element.insertAdjacentHTML()` | `position, text` | Inserts raw HTML at a specified position relative to an element. |
+| `eval()` | `code` | Executes a string as arbitrary JavaScript. |
+| `Function()` | `arg..., body` | Creates and compiles a new function from a string. |
+| `setTimeout()` / `setInterval()` | `code, delay` | Executes a string as JS if passed a string instead of a function. |
+| `location` / `location.href` / `assign()` / `replace()` | `url` | Redirects; vulnerable to `javascript:` pseudo-protocol. |
+| `script.src` | `url` | Loads and executes an external JavaScript file. |
+| `jQuery` (`$()`, `.html()`, `.append()`) | `selector / html` | Parses raw HTML strings (e.g., `$(location.hash)`). |
+
+## Quick Payloads by Context
+
+| Context | Payload Example |
+| :--- | :--- |
+| **HTML body** | `<script>alert(1)</script>`<br>`<img src=x onerror=alert(1)>` |
+| **HTML attribute** | `" onmouseover="alert(1)`<br>`"><script>alert(1)</script>` |
+| **JavaScript string** | `'-alert(1)-'`<br>`</script><script>alert(1)</script>` |
+| **URL / `href`** | `javascript:alert(1)` |
+| **Event handler bypass** | `<svg onload=alert(1)>`<br>`<details open ontoggle=alert(1)>` |
+
+## Remediation
+
+- **Output encoding**: Context-aware escaping (HTML, attribute, JS, URL) before rendering user input.
+- **Safe DOM APIs**: Use `textContent` / `innerText` instead of `innerHTML` / `outerHTML`.
+- **Sanitization**: If raw HTML is required, sanitize with a proven library (e.g., **DOMPurify**).
+- **CSP**: Enforce a strict `Content-Security-Policy` header to restrict inline scripts and untrusted sources.
+- **Cookies**: Set `HttpOnly` (blocks `document.cookie` access) and `Secure` flags.
