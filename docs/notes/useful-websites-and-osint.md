@@ -46,11 +46,12 @@
 
 ## Diagrams & Documentation
 
-| Website name                        | Description                     | Access | Rating |
-| ----------------------------------- | ------------------------------- | :----: | :----: |
-| [AsciiFlow](https://asciiflow.com)  | Online ascii art diagram maker. |   🟢   |   ✨    |
-| [DrawIO](https://app.diagrams.net/) | Online free diagram drawing.    |   🟢   |   ✅    |
-| [Textik](https://textik.com)        | Online ascii art diagram maker. |   🟢   |   ✨    |
+| Website name                                | Description                           | Access | Rating |
+| ------------------------------------------- | ------------------------------------- | :----: | :----: |
+| [AsciiFlow](https://asciiflow.com)          | Online ascii art diagram maker.       |   🟢   |   ✨    |
+| [DrawIO](https://app.diagrams.net/)         | Online free diagram drawing.          |   🟢   |   ✅    |
+| [Textik](https://textik.com)                | Online ascii art diagram maker.       |   🟢   |   ✨    |
+| [TreeMaker](https://tree.nathanfriend.com/) | Online hierarchical tree ascii maker. |   🟢   |   ✨    |
 
 ## Encoding & Decoding
 
